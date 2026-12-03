@@ -65,11 +65,50 @@ const FUNDS = [
     lastNav: 1.0079,
     lastNavDate: "2026-11-16",
     // 主动权益基金，无跟踪指数/ETF，直接用自身持仓加权
-    // 持仓 = 2026Q2 全量底仓（14 只）+ 2026Q3 最新权重覆盖，合计覆盖 93.21%
+    // 持仓 = 2026Q2 全量底仓（14 只）+ 2026Q3 最新权重覆盖 + Q3 新进重仓（北特科技/光洋股份）
     holdingsSource: "024648",
     holdingsScale: 1,
-    // 2026Q3 股票仓位 93.49%，与持仓覆盖率基本吻合，残差按已覆盖均值补齐
+    // 2026Q3 股票仓位 93.49%。多期权重拼接口径下用归一化后的 100% 敞口，
+    // 该值仅在合并合计低于股票仓位时用于补齐残差
     holdingsEquity: 0.9349,
+    preferHoldings: true,
+  },
+  {
+    id: "ent",
+    name: "富国中证娱乐主题指数增强(LOF)C",
+    code: "014256",
+    refName: "中证娱乐主题指数增强 · 161036",
+    color: "#9a5a7a",
+    lastNav: 0.6387,
+    lastNavDate: "2026-11-16",
+    // 指数增强基金，用自身持仓加权；场内 161036 是 A 类且常年折溢价（当前折价约 3.7%），
+    // 价格涨跌会混入折溢价变化，因此不作为估值主锚
+    // 持仓 = 2026Q2 全量底仓（66 只）+ 2026Q3 最新权重覆盖，合计覆盖 81.60%
+    holdingsSource: "014256",
+    holdingsScale: 1,
+    // 2026Q3 股票仓位 93.88%，未覆盖部分按已覆盖均值补齐
+    holdingsEquity: 0.9388,
+    preferHoldings: true,
+  },
+  {
+    id: "coal",
+    name: "富国中证煤炭指数(LOF)C",
+    code: "013275",
+    // 场内 A 类 161032 常年折溢价，估值锚用同标的的煤炭ETF 515220 的 IOPV（实时净值）
+    secid: "1.515220",
+    tencent: "sh515220",
+    refName: "中证煤炭指数 399998 · 煤炭ETF 515220",
+    color: "#6b7a4a",
+    lastNav: 2.085,
+    lastNavDate: "2026-12-02",
+    // 普通指数基金，直接持股；2026Q2 全量底仓 44 只（94.36%）+ Q3 最新权重覆盖
+    holdingsSource: "013275",
+    holdingsScale: 1,
+    holdingsEquity: 0.95,
+    // 1283 个交易日回归： NAV 涨跌 ≈ 0.94 × 标的 ETF 净值涨跌（含分红再投资差异）。
+    // 滚动 40/80/120 日检验 beta 0.944~0.952，校正后跟踪误差 MAE 0.029pp（不校正 0.069pp）
+    etfBlend: 0.9,
+    indexBeta: 0.95,
     preferHoldings: true,
   },
 ];
@@ -436,20 +475,27 @@ async function fetchTencent(symbol) {
 
 async function fetchQuote(fund) {
   const errors = [];
-  // 主动权益基金没有场内代码，只走持仓估值，避免每轮发无效请求
-  if (fund.secid) {
-    try {
-      const data = await fetchEastmoney(fund.secid);
-      return parseQuote(data, "eastmoney");
-    } catch (e) {
-      errors.push(e.message || String(e));
-    }
-  }
-  if (fund.tencent) {
-    try {
-      return await fetchTencent(fund.tencent);
-    } catch (e) {
-      errors.push(e.message || String(e));
+  // 主动权益基金没有场内代码，只走持仓估值，避免每轮发无效请求。
+  // 需要 IOPV（ETF 实时净值）做锚的基金必须优先腾讯：东财 stock/get 只给价格，
+  // 会把场内折溢价算进估值。实测 60 日误差：净值锚 0.013pp，价格锚 0.200pp。
+  const wantsIopv = Boolean(fund.tencent) && Number(fund.etfBlend) > 0;
+  const order = wantsIopv ? ["tencent", "eastmoney"] : ["eastmoney", "tencent"];
+  for (const src of order) {
+    if (src === "eastmoney") {
+      if (!fund.secid) continue;
+      try {
+        const data = await fetchEastmoney(fund.secid);
+        return parseQuote(data, "eastmoney");
+      } catch (e) {
+        errors.push(e.message || String(e));
+      }
+    } else {
+      if (!fund.tencent) continue;
+      try {
+        return await fetchTencent(fund.tencent);
+      } catch (e) {
+        errors.push(e.message || String(e));
+      }
     }
   }
   throw new Error(errors.join(" / ") || "无行情源（纯持仓估值）");

@@ -9,7 +9,7 @@
  *     --source "https://example.com/news"
  *
  * 参数：
- *   --fund     基金代码（012734 / 011513 / 024648）或 id（ai / nev / mfg），必填
+ *   --fund     基金代码（012734 / 011513 / 024648 / 014256 / 013275）或 id（ai / nev / mfg / ent / coal），必填
  *   --target   目标交易日 YYYY-MM-DD，缺省自动取下一个工作日
  *   --dir      up / down / flat（也接受 涨 / 跌 / 平）
  *   --conf     置信度 0-100，缺省 55
@@ -29,11 +29,15 @@ const FUND_ID_BY_CODE = {
   "012734": "ai",
   "011513": "nev",
   "024648": "mfg",
+  "014256": "ent",
+  "013275": "coal",
 };
 const CODE_BY_FUND_ID = {
   ai: "012734",
   nev: "011513",
   mfg: "024648",
+  ent: "014256",
+  coal: "013275",
 };
 
 function parseArgs(argv) {
@@ -90,13 +94,51 @@ function readStore() {
   }
 }
 
+/** 读「今天」的方向：优先用今日估值（净值未出），否则回退到最近真实净值（取不到返回 null） */
+async function prevDirOf(fundId) {
+  try {
+    const res = await fetch("http://127.0.0.1:5173/api/daily-estimates", {
+      signal: AbortSignal.timeout(5000),
+    });
+    if (res.ok) {
+      const j = await res.json();
+      const days = (j && j.days) || {};
+      const todayKey = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Shanghai",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date());
+      const est = days[todayKey] && days[todayKey].funds && days[todayKey].funds[fundId];
+      if (est && Number.isFinite(est.pct) && est.pct !== 0) {
+        return est.pct > 0 ? "up" : "down";
+      }
+    }
+  } catch {
+    // 继续回退
+  }
+  try {
+    const res = await fetch("http://127.0.0.1:5173/api/history", {
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!res.ok) return null;
+    const j = await res.json();
+    const pts = (j.funds && j.funds[fundId] && j.funds[fundId].points) || [];
+    const last = pts[pts.length - 1];
+    if (!last || !Number.isFinite(last.dailyPct)) return null;
+    return last.dailyPct > 0 ? "up" : last.dailyPct < 0 ? "down" : null;
+  } catch {
+    return null;
+  }
+}
+
 function main() {
   const args = parseArgs(process.argv.slice(2));
   const rawFund = String(args.fund || "").trim();
   const fundCode = CODE_BY_FUND_ID[rawFund] || rawFund;
   const fundId = FUND_ID_BY_CODE[fundCode];
   if (!fundId) {
-    console.error(`未知基金：${rawFund}（支持 012734 / 011513 / 024648）`);
+    console.error(`未知基金：${rawFund}（支持 012734 / 011513 / 024648 / 014256 / 013275）`);
     process.exit(1);
   }
 
@@ -160,6 +202,40 @@ function main() {
     }（置信 ${confidence}%）`
   );
   console.log(`已写入 ${path.relative(ROOT, FILE)}`);
+  return { direction, confidence, fundId, reasons: record.reasons };
 }
 
-main();
+async function run() {
+  const res = main();
+  if (!res) return;
+  const { direction, confidence, fundId, reasons } = res;
+
+  const prevDir = await prevDirOf(fundId);
+  if (prevDir && direction !== "flat" && direction !== prevDir) {
+    const hasTrigger = reasons.some((r) => /反转触发/.test(r));
+    if (!hasTrigger) {
+      console.warn(
+        "⚠ 反转单缺少触发依据：昨天是" +
+          (prevDir === "up" ? "涨" : "跌") +
+          "，今天要猜" +
+          (direction === "up" ? "涨" : "跌") +
+          "。方法论要求至少一条 reason 以「反转触发：」开头并写明阈值，否则应改为顺势。"
+      );
+    } else {
+      console.log(
+        `反转单已记录触发依据（昨日 ${prevDir === "up" ? "涨" : "跌"} → 猜 ${
+          direction === "up" ? "涨" : "跌"
+        }）`
+      );
+    }
+  }
+
+  if (confidence > 75) {
+    console.warn(`⚠ 置信度 ${confidence}% 超过方法论上限 75%，建议压到 52-68 区间。`);
+  }
+}
+
+run().catch((e) => {
+  console.error(e.message || e);
+  process.exit(1);
+});

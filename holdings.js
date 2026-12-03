@@ -77,6 +77,7 @@ function pickMergedHoldings(html) {
 
   const weightByCode = new Map(fullest.holdings.map((h) => [h.code, h]));
   let updatedWeights = 0;
+  let addedHoldings = 0;
   if (latest && latest.period !== fullest.period) {
     for (const item of latest.holdings) {
       const exist = weightByCode.get(item.code);
@@ -84,21 +85,34 @@ function pickMergedHoldings(html) {
         exist.weight = item.weight;
         exist.weightFrom = latest.period;
         updatedWeights += 1;
+      } else {
+        // 最新一期新进的重仓股必须补进来，否则这部分净值完全不在模型里
+        weightByCode.set(item.code, { ...item, weightFrom: latest.period });
+        addedHoldings += 1;
       }
     }
   }
 
-  const holdings = [...weightByCode.values()];
-  const sumWeight = Number(holdings.reduce((a, b) => a + b.weight, 0).toFixed(4));
+  let holdings = [...weightByCode.values()];
+  let sumWeight = Number(holdings.reduce((a, b) => a + b.weight, 0).toFixed(4));
+  // 多期权重拼接后合计可能超过 100%（底仓是旧季度的），按比例归一，避免敞口 >100%
+  const rawSumWeight = sumWeight;
+  if (sumWeight > 100.0001) {
+    const k = 100 / sumWeight;
+    holdings = holdings.map((h) => ({ ...h, weight: Number((h.weight * k).toFixed(4)) }));
+    sumWeight = Number(holdings.reduce((a, b) => a + b.weight, 0).toFixed(4));
+  }
 
   return {
     holdings,
     sumWeight,
+    rawSumWeight,
     n: holdings.length,
     period: fullest.period,
     label: fullest.label,
     weightPeriod: latest && latest.period !== fullest.period ? latest.period : fullest.period,
     updatedWeights,
+    addedHoldings,
     latestPeriod: latest ? latest.period : null,
   };
 }
@@ -133,6 +147,8 @@ async function fetchHoldingsFromEastmoney(code) {
     label: picked.label,
     weightPeriod: picked.weightPeriod,
     updatedWeights: picked.updatedWeights,
+    addedHoldings: picked.addedHoldings,
+    rawSumWeight: picked.rawSumWeight,
     periodN: holdings.length,
   };
 }

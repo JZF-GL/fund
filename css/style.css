@@ -14,6 +14,8 @@ body[data-theme="purple"] {
   --line-1: #6b4c9a;
   --line-2: #4a6b8a;
   --line-3: #8b6a5a;
+  --line-4: #9a5a7a;
+  --line-5: #6b7a4a;
   --ma-10: #c9a45c;
   --ma-20: #6fa8a0;
   --btn: #6b4c9a;
@@ -37,6 +39,8 @@ body[data-theme="slate"] {
   --line-1: #3d5a7a;
   --line-2: #4a6b5a;
   --line-3: #6a5a4a;
+  --line-4: #7a4a5a;
+  --line-5: #66714a;
   --ma-10: #bfa06a;
   --ma-20: #6f9a92;
   --btn: #3d5a7a;
@@ -386,7 +390,7 @@ body {
   font-size: 14px;
   cursor: pointer;
   text-align: left;
-  min-width: 180px;
+  min-width: 160px;
   flex: 1;
   transition: border-color 0.15s, color 0.15s, background 0.15s;
 }

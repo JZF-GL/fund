@@ -29,6 +29,24 @@ const FUNDS = [
     lastNav: 1.0079,
     lastNavDate: "2026-11-16",
   },
+  {
+    id: "ent",
+    name: "富国中证娱乐主题指数增强(LOF)C",
+    code: "014256",
+    refName: "中证娱乐主题指数增强 · 161036",
+    colorVar: "--line-4",
+    lastNav: 0.6387,
+    lastNavDate: "2026-11-16",
+  },
+  {
+    id: "coal",
+    name: "富国中证煤炭指数(LOF)C",
+    code: "013275",
+    refName: "中证煤炭指数 399998 · 煤炭ETF 515220",
+    colorVar: "--line-5",
+    lastNav: 2.085,
+    lastNavDate: "2026-12-02",
+  },
 ];
 
 function cssVar(name, fallback = "#6b4c9a") {
@@ -64,7 +82,7 @@ const state = {
   dailyEstimates: null,
   compareChart: null,
   compareRange: 30,
-  compareMode: "nav",
+  compareMode: "pct",
   guess: null,
   guessMonth: null,
 };
@@ -174,6 +192,11 @@ function formatPct(v) {
   if (v == null || Number.isNaN(v)) return "--";
   const sign = v > 0 ? "+" : "";
   return `${sign}${Number(v).toFixed(2)}%`;
+}
+
+function formatPctAbs(v) {
+  if (v == null || Number.isNaN(v)) return "--";
+  return `${Math.abs(Number(v)).toFixed(2)}%`;
 }
 
 function textClass(v) {
@@ -661,11 +684,34 @@ async function refreshGuess() {
   }
 }
 
+// 纯惯性基线：预测「明天 = 今天」在同一批已结算记录上的命中率
+// 用于对照模型是否真的跑赢了最笨的规则
+function momentumBaseline(settled, fundId) {
+  const hist = state.hist && state.hist.funds && state.hist.funds[fundId];
+  const pts = (hist && hist.points) || [];
+  if (!pts.length) return null;
+  const idx = new Map();
+  pts.forEach((p, i) => idx.set(dayKeyOf(p.ts), i));
+  let n = 0;
+  let hit = 0;
+  for (const p of settled) {
+    const i = idx.get(p.targetDate);
+    if (i == null || i <= 0) continue;
+    const prevPct = pts[i - 1].dailyPct;
+    if (!Number.isFinite(prevPct) || prevPct === 0) continue;
+    const prevDir = prevPct > 0 ? "up" : "down";
+    n += 1;
+    if (prevDir === p.actual.direction) hit += 1;
+  }
+  return n ? { n, hit, rate: (hit / n) * 100 } : null;
+}
+
 function renderGuessCalendar() {
   const grid = $("#guessCalendar");
   const label = $("#guessMonthLabel");
   const stats = $("#guessStats");
   if (!grid || !label) return;
+  const fund = activeFund();
 
   if (!state.guessMonth) state.guessMonth = monthStart(new Date());
   const m = state.guessMonth;
@@ -747,6 +793,12 @@ function renderGuessCalendar() {
   const parts = [];
   if (settled.length) {
     parts.push(`累计已结算 ${settled.length} 天 · 命中 ${hits} · ${acc}%`);
+    const base = momentumBaseline(settled, fund.id);
+    if (base) {
+      parts.push(
+        `纯惯性基线 ${base.rate.toFixed(0)}%（${base.hit}/${base.n}）`
+      );
+    }
   } else {
     parts.push("暂无已结算预测");
   }
@@ -812,18 +864,11 @@ function buildCompareRows(fundId) {
     if (realNav != null && estNav != null) {
       err = Number((estNav - realNav).toFixed(6));
       pctErr = realNav > 0 ? Number((((estNav / realNav) - 1) * 100).toFixed(4)) : null;
-      absErrSum += Math.abs(err);
-      signedErrSum += err;
-      if (pctErr != null) absPctErrSum += Math.abs(pctErr);
-      matchNav += 1;
     }
 
     let dailyPctErr = null;
     if (realPct != null && estPct != null) {
       dailyPctErr = Number((estPct - realPct).toFixed(4));
-      absDailyPctErrSum += Math.abs(dailyPctErr);
-      signedDailyPctErrSum += dailyPctErr;
-      matchPct += 1;
     }
 
     return {
@@ -846,6 +891,21 @@ function buildCompareRows(fundId) {
       })
     : rows;
 
+  // 统计必须按当前区间重算，不能沿用未过滤的累计值
+  for (const r of filtered) {
+    if (r.err != null) {
+      absErrSum += Math.abs(r.err);
+      signedErrSum += r.err;
+      if (r.pctErr != null) absPctErrSum += Math.abs(r.pctErr);
+      matchNav += 1;
+    }
+    if (r.dailyPctErr != null) {
+      absDailyPctErrSum += Math.abs(r.dailyPctErr);
+      signedDailyPctErrSum += r.dailyPctErr;
+      matchPct += 1;
+    }
+  }
+
   return {
     rows: filtered,
     stats: {
@@ -856,7 +916,7 @@ function buildCompareRows(fundId) {
       matchPct,
       maeDailyPct: matchPct ? absDailyPctErrSum / matchPct : null,
       biasDailyPct: matchPct ? signedDailyPctErrSum / matchPct : null,
-      total: rows.length,
+      total: filtered.length,
     },
   };
 }
@@ -898,7 +958,7 @@ function updateCompareChart() {
     if (isPctMode) {
       if (stats.matchPct > 0) {
         metaEl.textContent =
-          `涨幅重叠 ${stats.matchPct}/${rows.length} 日 · 涨幅绝对误差均值 ${formatPct(stats.maeDailyPct)}` +
+          `涨幅重叠 ${stats.matchPct}/${rows.length} 日 · 涨幅绝对误差均值 ${formatPctAbs(stats.maeDailyPct)}` +
           ` · 偏差(系-真) ${formatPct(stats.biasDailyPct)}`;
       } else {
         metaEl.textContent = `共 ${rows.length} 个日期 · 暂无日涨幅重叠数据`;
@@ -906,7 +966,7 @@ function updateCompareChart() {
     } else if (stats.matchCount > 0) {
       metaEl.textContent =
         `重叠交易日 ${stats.matchCount}/${rows.length} · 净值绝对误差均值 ${stats.maeNav.toFixed(4)}` +
-        ` · 相对误差均值 ${formatPct(stats.maePct)} · 偏差(系统-真实) ${stats.biasNav.toFixed(4)}`;
+        ` · 相对误差均值 ${formatPctAbs(stats.maePct)} · 偏差(系统-真实) ${stats.biasNav.toFixed(4)}`;
     } else {
       metaEl.textContent = `共 ${rows.length} 个日期 · 暂无系统估值与真实净值重叠，继续采集后可对比`;
     }

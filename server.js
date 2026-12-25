@@ -782,7 +782,18 @@ async function collectOnce({ broadcastUpdate = true } = {}) {
     }
 
     const okValues = Object.values(values).filter((v) => v != null).length;
-    if (okValues === 0) throw new Error("全部估值计算失败");
+    if (okValues === 0) {
+      console.log(
+        "[collect] all estimates failed; index=" +
+          indexResults
+            .map((r) => `${r.fund.id}:${r.error ? "ERR " + r.error : "ok"}`)
+            .join(" | ") +
+          `; stockQuotes=${Object.keys(stockQuotes || {}).length}; holdings=${Object.keys(
+            holdingsState.byFund
+          ).join(",")}`
+      );
+      throw new Error("全部估值计算失败");
+    }
 
     const timeLabel = formatTime(now);
     const last = day.points[day.points.length - 1];

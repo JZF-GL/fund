@@ -638,6 +638,7 @@ async function refreshHistory() {
     updateHistoryCharts();
     renderCards();
     updateCompareChart();
+    if (state.guess) renderGuessCalendar();
   } catch (e) {
     if (el) el.textContent = `历史净值失败: ${e.message || e}`;
   }
@@ -706,6 +707,10 @@ function momentumBaseline(settled, fundId) {
   return n ? { n, hit, rate: (hit / n) * 100 } : null;
 }
 
+const STRAT_ORDER = ["classic", "evolved", "rule"];
+const STRAT_LABEL = { classic: "旧", evolved: "进", rule: "规" };
+const STRAT_TIP = { classic: "旧版策略", evolved: "进化版策略", rule: "规则引擎（14:45 自动）" };
+
 function renderGuessCalendar() {
   const grid = $("#guessCalendar");
   const label = $("#guessMonthLabel");
@@ -718,9 +723,25 @@ function renderGuessCalendar() {
   label.textContent = `${m.getFullYear()}年${m.getMonth() + 1}月`;
 
   const preds = (state.guess && state.guess.predictions) || [];
-  const byDate = new Map(preds.map((p) => [p.targetDate, p]));
+  const byDate = new Map();
+  for (const p of preds) {
+    if (!p || !p.targetDate) continue;
+    if (!byDate.has(p.targetDate)) byDate.set(p.targetDate, []);
+    byDate.get(p.targetDate).push(p);
+  }
+  for (const arr of byDate.values()) {
+    arr.sort(
+      (a, b) =>
+        STRAT_ORDER.indexOf(a.strategy || "classic") -
+        STRAT_ORDER.indexOf(b.strategy || "classic")
+    );
+  }
   const today = dayKeyOf(Date.now());
   const dirText = { up: "涨", down: "跌", flat: "平" };
+  const fmtPct = (v) =>
+    v == null || !Number.isFinite(Number(v))
+      ? ""
+      : `${Number(v) > 0 ? "+" : ""}${Number(v).toFixed(2)}%`;
 
   const firstWeekday =
     (new Date(m.getFullYear(), m.getMonth(), 1).getDay() + 6) % 7; // 周一=0
@@ -733,32 +754,64 @@ function renderGuessCalendar() {
   for (let d = 1; d <= days; d++) {
     const dt = new Date(m.getFullYear(), m.getMonth(), d);
     const key = dayKeyOf(dt.getTime());
-    const pred = byDate.get(key);
+    const recs = byDate.get(key);
     const cls = ["guess-cell"];
     if (dt.getDay() === 0 || dt.getDay() === 6) cls.push("weekend");
     if (key === today) cls.push("today");
 
     let inner = `<div class="g-date">${d}</div>`;
     let tip = "";
-    if (pred) {
-      const actual = pred.actual;
-      if (actual && actual.hit != null) cls.push(actual.hit ? "hit" : "miss");
-      else cls.push("pending");
-      inner += `<div class="g-line"><span class="g-k">猜</span><span class="g-dir ${
-        pred.direction
-      }">${dirText[pred.direction] || "--"}</span><span class="g-conf">${
-        pred.confidence != null ? pred.confidence : ""
-      }</span></div>`;
-      if (actual && actual.direction) {
-        inner += `<div class="g-line"><span class="g-k">实</span><span class="g-dir ${
-          actual.direction
-        }">${dirText[actual.direction] || "--"}</span><span class="g-mark ${
-          actual.hit ? "ok" : "no"
-        }">${actual.hit ? "✓" : "✗"}</span></div>`;
+    if (recs && recs.length) {
+      const actual = recs[0].actual;
+      const settled = !!(actual && actual.hit != null);
+      if (settled) {
+        const hits = recs.filter((r) => r.actual && r.actual.hit).length;
+        if (hits === recs.length) cls.push("hit");
+        else if (hits === 0) cls.push("miss");
+        else cls.push("mixed");
       } else {
-        inner += `<div class="g-line"><span class="g-k">实</span><span class="g-muted">待定</span></div>`;
+        cls.push("pending");
       }
-      tip = [pred.summary, ...(pred.reasons || [])].filter(Boolean).join("\n");
+      for (const r of recs) {
+        const st = r.strategy || "classic";
+        const hit = r.actual && r.actual.hit;
+        inner += `<div class="g-line"><span class="g-k g-s-${st}" title="${escAttr(
+          STRAT_TIP[st] || st
+        )}">${STRAT_LABEL[st] || "?"}</span><span class="g-dir ${
+          r.direction
+        }">${dirText[r.direction] || "--"}</span><span class="g-conf">${
+          r.confidence != null ? r.confidence : ""
+        }</span>${
+          settled
+            ? `<span class="g-mark ${hit ? "ok" : "no"}">${hit ? "✓" : "✗"}</span>`
+            : ""
+        }</div>`;
+      }
+      if (actual && actual.direction) {
+        inner += `<div class="g-line g-actual"><span class="g-k">实</span><span class="g-dir ${
+          actual.direction
+        }">${dirText[actual.direction] || "--"}</span><span class="g-conf">${fmtPct(
+          actual.pct
+        )}</span></div>`;
+      } else {
+        inner += `<div class="g-line g-actual"><span class="g-k">实</span><span class="g-muted">待定</span></div>`;
+      }
+      const tipLines = [];
+      for (const r of recs) {
+        const st = r.strategy || "classic";
+        tipLines.push(`【${STRAT_TIP[st] || st}】${r.summary || ""}`);
+        if (r.thesis) tipLines.push(`论点：${r.thesis}`);
+        if (r.invalidation) tipLines.push(`认错：${r.invalidation}`);
+        for (const x of r.reasons || []) tipLines.push(`· ${x}`);
+      }
+      if (actual) {
+        tipLines.push(
+          `实际：${actual.date || key} ${
+            actual.direction ? dirText[actual.direction] || "" : ""
+          } ${fmtPct(actual.pct)}`
+        );
+      }
+      tip = tipLines.join("\n");
     }
     cells.push(
       `<div class="${cls.join(" ")}"${
@@ -769,31 +822,49 @@ function renderGuessCalendar() {
   grid.innerHTML = cells.join("");
 
   const settled = preds.filter((p) => p.actual && p.actual.hit != null);
-  const hits = settled.filter((p) => p.actual.hit).length;
-  const acc = settled.length ? ((hits / settled.length) * 100).toFixed(0) : null;
 
-  // 近 30 个工作日内的准确率（按目标日统计）
+  // 近 30 个工作日内的准确率（按目标日、按策略分别统计）
   const accEl = $("#guessAcc30");
   if (accEl) {
     const cutoffKey = dayKeyOf(shiftWorkdays(Date.now(), -30).getTime());
     const recent = settled.filter((p) => String(p.targetDate) >= cutoffKey);
-    const recentHits = recent.filter((p) => p.actual.hit).length;
     if (!recent.length) {
       accEl.textContent = "近30个工作日：暂无已结算";
+      accEl.title = "统计目标日在最近 30 个工作日内的已结算预测";
     } else {
-      const rate = ((recentHits / recent.length) * 100).toFixed(0);
-      accEl.innerHTML = `近30个工作日：命中 <b>${recentHits}/${recent.length}</b> · ${rate}%`;
+      const segs = STRAT_ORDER.map((st) => {
+        const arr = recent.filter((p) => (p.strategy || "classic") === st);
+        if (!arr.length) {
+          return `<span class="g-acc-item"><span class="g-k">${STRAT_LABEL[st]}</span> --</span>`;
+        }
+        const h = arr.filter((p) => p.actual.hit).length;
+        const rate = ((h / arr.length) * 100).toFixed(0);
+        return `<span class="g-acc-item"><span class="g-k">${STRAT_LABEL[st]}</span> <b>${rate}%</b> (${h}/${arr.length})</span>`;
+      });
+      accEl.innerHTML = `近30个工作日：${segs.join(" · ")}`;
+      accEl.title =
+        "近30个工作日命中率：旧=旧版策略，进=进化版策略，规=规则引擎（14:45 自动）";
     }
   }
 
-  const upcoming = preds
-    .filter((p) => !p.actual || p.actual.hit == null)
-    .sort((a, b) => String(a.targetDate).localeCompare(String(b.targetDate)))[0];
+  // 纯惯性基线：同一目标日只算一次（三策略会共享同一天）
+  const settledByDate = new Map();
+  for (const p of settled) {
+    if (!settledByDate.has(p.targetDate)) settledByDate.set(p.targetDate, p);
+  }
+  const baselineSet = [...settledByDate.values()];
 
   const parts = [];
   if (settled.length) {
-    parts.push(`累计已结算 ${settled.length} 天 · 命中 ${hits} · ${acc}%`);
-    const base = momentumBaseline(settled, fund.id);
+    const cum = STRAT_ORDER.map((st) => {
+      const arr = settled.filter((p) => (p.strategy || "classic") === st);
+      if (!arr.length) return null;
+      const h = arr.filter((p) => p.actual.hit).length;
+      const rate = ((h / arr.length) * 100).toFixed(0);
+      return `${STRAT_LABEL[st]} ${rate}%（${h}/${arr.length}）`;
+    }).filter(Boolean);
+    parts.push(`累计：${cum.join(" · ")}`);
+    const base = momentumBaseline(baselineSet, fund.id);
     if (base) {
       parts.push(
         `纯惯性基线 ${base.rate.toFixed(0)}%（${base.hit}/${base.n}）`
@@ -802,12 +873,29 @@ function renderGuessCalendar() {
   } else {
     parts.push("暂无已结算预测");
   }
-  if (upcoming) {
-    parts.push(
-      `下一次：${upcoming.targetDate} 猜${
-        dirText[upcoming.direction] || "--"
-      }（${upcoming.confidence != null ? upcoming.confidence : "--"}%）`
+
+  const pendingByDate = new Map();
+  for (const p of preds) {
+    if (p.actual && p.actual.hit != null) continue;
+    if (!pendingByDate.has(p.targetDate)) pendingByDate.set(p.targetDate, []);
+    pendingByDate.get(p.targetDate).push(p);
+  }
+  const nextKey = [...pendingByDate.keys()].sort()[0];
+  if (nextKey) {
+    const recs = pendingByDate.get(nextKey).sort(
+      (a, b) =>
+        STRAT_ORDER.indexOf(a.strategy || "classic") -
+        STRAT_ORDER.indexOf(b.strategy || "classic")
     );
+    const desc = recs
+      .map(
+        (r) =>
+          `${STRAT_LABEL[r.strategy || "classic"]}${
+            dirText[r.direction] || "--"
+          }${r.confidence != null ? r.confidence : "--"}`
+      )
+      .join("/");
+    parts.push(`下一次：${nextKey} ${desc}`);
   }
   if (stats) stats.textContent = parts.join(" · ");
 }

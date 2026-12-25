@@ -21,7 +21,8 @@
         "http://stock.10jqka.com.cn/20261102/c681350845.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1793610398218
+      "createdAt": 1793610398218,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -42,7 +43,8 @@
         "http://stock.10jqka.com.cn/20261102/c681351576.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1793610398160
+      "createdAt": 1793610398160,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -63,7 +65,8 @@
         "https://m.cnfin.com/yw-lb//zixun/20261103/4490285_1.html"
       ],
       "model": "opencode",
-      "createdAt": 1793697202825
+      "createdAt": 1793697202825,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -85,7 +88,8 @@
         "https://m.cls.cn/detail/2523140"
       ],
       "model": "opencode",
-      "createdAt": 1793697202768
+      "createdAt": 1793697202768,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -105,7 +109,8 @@
         "https://www.cls.cn/detail/2523506"
       ],
       "model": "opencode",
-      "createdAt": 1793775274311
+      "createdAt": 1793775274311,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -127,7 +132,8 @@
         "https://hk.stockstar.com/IG2026110400022858.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1793775274251
+      "createdAt": 1793775274251,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -149,7 +155,8 @@
         "https://www.sfccn.com/2026/11-5/zNMDE1MjBfMjI5NDUzNg.html"
       ],
       "model": "opencode",
-      "createdAt": 1793860812106
+      "createdAt": 1793860812106,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -171,7 +178,8 @@
         "https://www.cls.cn/detail/2524714"
       ],
       "model": "opencode",
-      "createdAt": 1793860812044
+      "createdAt": 1793860812044,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -193,7 +201,8 @@
         "https://finance.cnr.cn/gundong/20261105/t20261105_527863228.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1793948699822
+      "createdAt": 1793948699822,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -215,7 +224,8 @@
         "https://www.163.com/dy/article/LB24LK2505198NMR.html"
       ],
       "model": "opencode",
-      "createdAt": 1793948699763
+      "createdAt": 1793948699763,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -237,7 +247,8 @@
         "https://www.163.com/dy/article/LB9HI54G0519D45U.html"
       ],
       "model": "opencode",
-      "createdAt": 1794209080782
+      "createdAt": 1794209080782,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -258,7 +269,8 @@
         "https://tags.sina.com.cn/finance_agu"
       ],
       "model": "opencode",
-      "createdAt": 1794209080725
+      "createdAt": 1794209080725,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -279,7 +291,8 @@
         "https://city.sina.com.cn/city_finance/2026-11-09/detail-iniycmtw2980037.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1794293342681
+      "createdAt": 1794293342681,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -300,7 +313,8 @@
         "https://www.21jingji.com/article/20261110/herald/d4d9486e14b7a2f8ef0ee2732f45812b.html"
       ],
       "model": "opencode",
-      "createdAt": 1794293342620
+      "createdAt": 1794293342620,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -321,7 +335,8 @@
         "https://www.jwview.com/jingwei/html/m/11-11/696517.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1794380781450
+      "createdAt": 1794380781450,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -342,7 +357,8 @@
         "https://www.tradingkey.com/zh-hans/analysis/stocks/us-stock/262299536-us-october-cpi-tops-forecasts-nasdaq-falls-nvidia-stock-drops-tradingkey"
       ],
       "model": "opencode",
-      "createdAt": 1794380781379
+      "createdAt": 1794380781379,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -363,7 +379,8 @@
         "https://goodsfu.10jqka.com.cn/20261112/c681739734.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1794467053806
+      "createdAt": 1794467053806,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -384,7 +401,8 @@
         "https://cn.nytimes.com/technology/20261112/nvidia-jensen-huang/"
       ],
       "model": "opencode",
-      "createdAt": 1794467053744
+      "createdAt": 1794467053744,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -405,7 +423,8 @@
         "https://www.smm.cn/report/detail/6630"
       ],
       "model": "opencode",
-      "createdAt": 1794552540822
+      "createdAt": 1794552540822,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -426,7 +445,8 @@
         "https://finance.sina.com.cn/stock/usstock/c/2026-11-13/doc-iniypqyp1379851.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1794552540764
+      "createdAt": 1794552540764,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -447,7 +467,8 @@
         "https://www.smm.cn/report/detail/6630"
       ],
       "model": "opencode",
-      "createdAt": 1794822617758
+      "createdAt": 1794822617758,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -468,7 +489,8 @@
         "https://finance.sina.com.cn/stock/bxjj/2026-11-16/doc-iniyxirc2410075.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1794822617696
+      "createdAt": 1794822617696,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -481,7 +503,8 @@
       "reasons": [],
       "sources": [],
       "model": "opencode",
-      "createdAt": 1794897601000
+      "createdAt": 1794897601000,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -494,7 +517,8 @@
       "reasons": [],
       "sources": [],
       "model": "opencode",
-      "createdAt": 1794897600000
+      "createdAt": 1794897600000,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -507,7 +531,8 @@
       "reasons": [],
       "sources": [],
       "model": "opencode",
-      "createdAt": 1794897603000
+      "createdAt": 1794897603000,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -520,7 +545,8 @@
       "reasons": [],
       "sources": [],
       "model": "opencode",
-      "createdAt": 1794897602000
+      "createdAt": 1794897602000,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -540,7 +566,8 @@
         "今日盘面：沪指 -0.16%，4500 只个股下跌，资金集中在算力，新能源车无催化"
       ],
       "model": "opencode",
-      "createdAt": 1794984005000
+      "createdAt": 1794984005000,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -562,7 +589,8 @@
         "每经：科创50冲高回落半日涨 0.48%，算力租赁、华为算力逆势走强"
       ],
       "model": "opencode",
-      "createdAt": 1794984004000
+      "createdAt": 1794984004000,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -583,7 +611,8 @@
         "11-18 盘面：AI 漫剧概念走弱，文投控股、浙文影业二连跌停"
       ],
       "model": "opencode",
-      "createdAt": 1794984007000
+      "createdAt": 1794984007000,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -606,7 +635,8 @@
         "11-18 盘面：宇树科技跌破 600 元，机器人链继续调整"
       ],
       "model": "opencode",
-      "createdAt": 1794984006000
+      "createdAt": 1794984006000,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -627,7 +657,8 @@
         "11-19 盘面：创业板 -1.06%，全市场近 4600 只个股飘绿"
       ],
       "model": "opencode",
-      "createdAt": 1795070409000
+      "createdAt": 1795070409000,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -650,7 +681,8 @@
         "每经：恒生科技指数下跌 2%，腾讯控股跌超 6%"
       ],
       "model": "opencode",
-      "createdAt": 1795070408000
+      "createdAt": 1795070408000,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -672,7 +704,8 @@
         "11-19 午评：影视院线、游戏板块延续大幅调整"
       ],
       "model": "opencode",
-      "createdAt": 1795070411000
+      "createdAt": 1795070411000,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -694,7 +727,8 @@
         "11-19 盘面：算力芯片暴跌、全市场近 4600 只个股飘绿"
       ],
       "model": "opencode",
-      "createdAt": 1795070410000
+      "createdAt": 1795070410000,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -715,7 +749,8 @@
         "11-20 盘面：三大指数集体低开，沪指盘中下探 3500.83，近 5200 只个股下跌"
       ],
       "model": "opencode",
-      "createdAt": 1795156944656
+      "createdAt": 1795156944656,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -737,7 +772,8 @@
         "财联社：11月20日投资避雷针 美三大股指高开低走均跌超2% AMD遭做空重挫近8%"
       ],
       "model": "opencode",
-      "createdAt": 1795156939850
+      "createdAt": 1795156939850,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -758,7 +794,8 @@
         "11-20 盘面：三大指数集体低开，CPO、贵金属、国防军工走弱"
       ],
       "model": "opencode",
-      "createdAt": 1795156929533
+      "createdAt": 1795156929533,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -780,7 +817,8 @@
         "11-20 盘面：创业板 -2.78%，中证500 -3.31%，小盘股去杠杆"
       ],
       "model": "opencode",
-      "createdAt": 1795156929523
+      "createdAt": 1795156929523,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -801,7 +839,8 @@
         "21经济网：英伟达上周五大跌14%，股市正在对人工智能板块进行重新定价"
       ],
       "model": "opencode",
-      "createdAt": 1795415798704
+      "createdAt": 1795415798704,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -822,7 +861,8 @@
         "11-23 盘面：创业板指 +2.60%，人形机器人概念涨停潮"
       ],
       "model": "opencode",
-      "createdAt": 1795415798785
+      "createdAt": 1795415798785,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -844,7 +884,8 @@
         "央广网：具身智能数据国家标准研制正式启动"
       ],
       "model": "opencode",
-      "createdAt": 1795415798846
+      "createdAt": 1795415798846,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -865,7 +906,8 @@
         "国家广电总局：中国—东盟微短剧国际传播发展报告"
       ],
       "model": "opencode",
-      "createdAt": 1795415798915
+      "createdAt": 1795415798915,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -887,7 +929,8 @@
         "21经济网：英伟达上周五大跌14%，周末链上交易 AI 股集体反弹"
       ],
       "model": "opencode",
-      "createdAt": 1795513293860
+      "createdAt": 1795513293860,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -909,7 +952,8 @@
         "11-24 盘面：电池板块多数下跌，利元亨跌超14%"
       ],
       "model": "opencode",
-      "createdAt": 1795513293931
+      "createdAt": 1795513293931,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -931,7 +975,8 @@
         "钛媒体：宇树涨停、珞石回A 物理AI站到AI行情C位"
       ],
       "model": "opencode",
-      "createdAt": 1795513293998
+      "createdAt": 1795513293998,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -953,7 +998,8 @@
         "11-24 盘面：AI漫剧概念活跃 文投控股涨停"
       ],
       "model": "opencode",
-      "createdAt": 1795513294062
+      "createdAt": 1795513294062,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -974,7 +1020,8 @@
         "财联社：沪指跌逾2% 半导体芯片、算力硬件、短剧、机器人、锂电池等方向跌幅居前 下跌个股近4800只"
       ],
       "model": "opencode",
-      "createdAt": 1795589164041
+      "createdAt": 1795589164041,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -996,7 +1043,8 @@
         "财联社：宁德时代跌超6%创19个月新低 A+H股总市值跌破1万亿"
       ],
       "model": "opencode",
-      "createdAt": 1795589164119
+      "createdAt": 1795589164119,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -1017,7 +1065,8 @@
         "东方财富：宇树跻身A股第三贵 人形机器人掀涨停潮"
       ],
       "model": "opencode",
-      "createdAt": 1795589164187
+      "createdAt": 1795589164187,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -1038,7 +1087,8 @@
         "新浪财经：11月25日大盘简评 半导体产业链再度回落"
       ],
       "model": "opencode",
-      "createdAt": 1795589164253
+      "createdAt": 1795589164253,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -1060,7 +1110,8 @@
         "11-26 盘面：贵金属、元件、油气、煤炭领涨；物理AI、影视院线、生物制品调整"
       ],
       "model": "opencode",
-      "createdAt": 1795675397181
+      "createdAt": 1795675397181,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -1082,7 +1133,8 @@
         "GPLP：广期所氢氧化锂期货将于11月26日上市交易 挂牌基准价75000元/吨"
       ],
       "model": "opencode",
-      "createdAt": 1795675397250
+      "createdAt": 1795675397250,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -1104,7 +1156,8 @@
         "财联社：人形机器人概念震荡下挫 上纬新材、华依科技等多股跌超10%"
       ],
       "model": "opencode",
-      "createdAt": 1795675397312
+      "createdAt": 1795675397312,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -1126,7 +1179,8 @@
         "财联社：恒生指数主连夜盘收涨0.96% 恒生科技指数收涨1.75%"
       ],
       "model": "opencode",
-      "createdAt": 1795675397370
+      "createdAt": 1795675397370,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -1148,7 +1202,8 @@
         "https://finance.cnr.cn/ycbd/20261127/t20261127_527885006.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1795761627022
+      "createdAt": 1795761627022,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -1170,7 +1225,8 @@
         "https://www.nbd.com.cn/articles/2026-11-22/4655223.html"
       ],
       "model": "opencode",
-      "createdAt": 1795761632866
+      "createdAt": 1795761632866,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -1191,7 +1247,8 @@
         "https://finance.cnr.cn/jjgd/20261123/t20261123_527881004.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1795761645527
+      "createdAt": 1795761645527,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -1212,7 +1269,8 @@
         "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261122_10838649.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1795761652297
+      "createdAt": 1795761652297,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -1233,7 +1291,8 @@
         "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1796021826823
+      "createdAt": 1796021826823,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -1254,7 +1313,8 @@
         "https://www.szse.cn/aboutus/trends/news/t20261122_623983.html"
       ],
       "model": "opencode",
-      "createdAt": 1796021834515
+      "createdAt": 1796021834515,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -1274,7 +1334,8 @@
         "https://finance.eastmoney.com/a/202611303942717949.html"
       ],
       "model": "opencode",
-      "createdAt": 1796021841284
+      "createdAt": 1796021841284,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -1295,7 +1356,8 @@
         "https://m.sohu.com/a/1108279162_222256"
       ],
       "model": "opencode",
-      "createdAt": 1796021848034
+      "createdAt": 1796021848034,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -1316,7 +1378,8 @@
         "https://wallstreetcn.com/articles/3787043"
       ],
       "model": "opencode",
-      "createdAt": 1796107044220
+      "createdAt": 1796107044220,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -1337,7 +1400,8 @@
         "https://wallstreetcn.com/articles/3787043"
       ],
       "model": "opencode",
-      "createdAt": 1796107050256
+      "createdAt": 1796107050256,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -1357,7 +1421,8 @@
         "https://news.sina.com.cn/c/2026-12-01/doc-inkaqzyh7472695.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1796107057256
+      "createdAt": 1796107057256,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -1378,7 +1443,8 @@
         "https://wallstreetcn.com/articles/3787043"
       ],
       "model": "opencode",
-      "createdAt": 1796107063286
+      "createdAt": 1796107063286,
+      "strategy": "classic"
     },
     {
       "fundId": "ai",
@@ -1399,7 +1465,8 @@
         "https://longbridge.com/zh-HK/topics/45145162"
       ],
       "model": "opencode",
-      "createdAt": 1796195619830
+      "createdAt": 1796195619830,
+      "strategy": "classic"
     },
     {
       "fundId": "nev",
@@ -1419,7 +1486,8 @@
         "http://sc.stock.cnfol.com/shichangceping/20261202/32437601.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1796195632570
+      "createdAt": 1796195632570,
+      "strategy": "classic"
     },
     {
       "fundId": "mfg",
@@ -1439,7 +1507,8 @@
         "http://sc.stock.cnfol.com/shichangceping/20261202/32437601.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1796195638338
+      "createdAt": 1796195638338,
+      "strategy": "classic"
     },
     {
       "fundId": "ent",
@@ -1459,8 +1528,1979 @@
         "http://sc.stock.cnfol.com/shichangceping/20261202/32437601.shtml"
       ],
       "model": "opencode",
-      "createdAt": 1796195644215
+      "createdAt": 1796195644215,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-03",
+      "targetDate": "2026-12-04",
+      "direction": "down",
+      "confidence": 60,
+      "summary": "AI连涨后放量回落，持仓广度恶化，顺势看跌",
+      "reasons": [
+        "今日估值 -1.14%，自日内高点回撤 1.15pp，收在日内低位（低点 -1.49%）",
+        "持仓 16 涨 / 37 跌，寒武纪 -5.45%、新易盛 -3.48%，广度仅 30%",
+        "创业板 -1.12%、科创50 -1.25%，AI 应用概念集体下挫，科技连涨后歇脚"
+      ],
+      "sources": [
+        "https://tmtpost.com/nictation/7793967.html",
+        "https://jiemian.com/article/13714761.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796280778640,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-03",
+      "targetDate": "2026-12-04",
+      "direction": "up",
+      "confidence": 55,
+      "summary": "锂电结构性强于大盘，但上行空间受创业板拖累",
+      "reasons": [
+        "今日估值 +0.51%，持仓 40 涨 / 26 跌，多氟多 +10.01%、华友钴业 +1.53%",
+        "固态电池安全国标立项，板块有事件性支撑",
+        "创业板 -1.12%，港股锂电前期大跌，宁德时代/比亚迪当日仍小跌，压制弹性"
+      ],
+      "sources": [
+        "https://m.163.com/news/article/LD7G7TT60512B07B.html",
+        "https://finance.sina.com.cn/money/fund/aiassistant/etfkp/2026-12-03/doc-inkaviwh6387517.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1796280804035,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-03",
+      "targetDate": "2026-12-04",
+      "direction": "down",
+      "confidence": 60,
+      "summary": "高位放量跳水，持仓 13 跌 3 涨，顺势看跌",
+      "reasons": [
+        "今日估值 -3.29%，自日内高点 +0.44% 回撤 3.72pp，收在低位（低点 -4.08%）",
+        "持仓 3 涨 / 13 跌，下跌占比 81%，福赛科技 -7.99%、模塑科技 -6.74%、斯菱智驱 -5.02%",
+        "近 5 日累计 +16.79%、近 10 日 +21%，高位获利盘集中兑现"
+      ],
+      "sources": [
+        "https://jiemian.com/article/13714761.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796280804139,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-03",
+      "targetDate": "2026-12-04",
+      "direction": "down",
+      "confidence": 52,
+      "summary": "传媒走弱跟随创业板，低置信看跌",
+      "reasons": [
+        "今日估值 -0.23%，持仓 32 涨 / 33 跌，广度中性；按规则跟随大盘方向",
+        "创业板 -1.12%，传媒板块承压，芒果超媒盘中跌超 10%，游戏影视方向走弱",
+        "版号发放放量属中期利好，但当日未兑现，置信度压至 52"
+      ],
+      "sources": [
+        "https://news.ifeng.com/c/8yYHDjVNSsc",
+        "https://tmtpost.com/nictation/7793608.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796280804246,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-03",
+      "targetDate": "2026-12-04",
+      "direction": "down",
+      "confidence": 54,
+      "summary": "煤价企稳但需求偏弱，价格在均线下，顺势看跌",
+      "reasons": [
+        "今日估值 -0.51%，持仓 10 涨 / 17 跌，陕西煤业 -2.09%、广汇能源 -1.80%",
+        "秦皇岛港库存 585 万吨（环比 -3.62%、周 -4.88%），港口煤价企稳回升，但电厂日耗 81 万吨环比 -2.6，需求仍弱",
+        "价格位于 MA5/MA20 下方（偏离 -0.61% / -1.83%），趋势偏弱，未命中反转触发"
+      ],
+      "sources": [
+        "https://www.sxcoal.com/hub/thermalcoal",
+        "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/849313927001/index.phtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1796280804347,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-04",
+      "targetDate": "2026-12-07",
+      "direction": "down",
+      "confidence": 58,
+      "summary": "OpenAI 利空冲击 AI 链，放量长上影，顺势看跌",
+      "reasons": [
+        "今日估值 -2.61%，自日内高点 +1.99% 回撤 4.61pp，收在日内低位（低点 -2.92%）",
+        "持仓 8 涨 / 45 跌，下跌占比 85%，新易盛 -7.21%、中际旭创 -8.31%",
+        "OpenAI 11 月年化营收较内部目标低近 20%，全球 AI 链抛售，创业板 -3.96%",
+        "今晚美国 11 月非农是下周议息前最后数据，事件风险下置信度不高于 58"
+      ],
+      "sources": [
+        "https://m.jrj.com.cn/madapter/stock/2026/12/04134759381682.shtml",
+        "https://www.cls.cn/detail/2552957"
+      ],
+      "model": "opencode",
+      "createdAt": 1796366387104,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-04",
+      "targetDate": "2026-12-07",
+      "direction": "down",
+      "confidence": 58,
+      "summary": "锂电光伏领跌，持仓 95% 下跌，顺势看跌",
+      "reasons": [
+        "今日估值 -4.07%，自日内高点 +0.20% 回撤 4.27pp，收在日内低位（低点 -4.27%）",
+        "持仓 3 涨 / 63 跌，下跌占比 95%，亿纬锂能 -6.43%、三花智控 -4.84%",
+        "化工、锂电、光伏领跌，创业板 -3.96%，全市场超 5000 只个股下跌",
+        "近 3 日 -4.69%、偏离 MA5 -3.5%，均未触及反转阈值，按规则顺势"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2552957",
+        "https://m.jrj.com.cn/madapter/stock/2026/12/04134759381682.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1796366387208,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-04",
+      "targetDate": "2026-12-07",
+      "direction": "down",
+      "confidence": 57,
+      "summary": "高位 8.4pp 跳水，持仓多数下跌，顺势看跌",
+      "reasons": [
+        "今日估值 -1.93%，日内最高 +6.44% 后回撤 8.37pp，天创时尚由涨转跌 -7.2%",
+        "持仓 5 涨 / 11 跌，新泉股份 -4.33%、模塑科技 -2.37%",
+        "近 3 日 -6.62%，高位波动加剧；未达反转阈值，按规则顺势"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2552957"
+      ],
+      "model": "opencode",
+      "createdAt": 1796366387305,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-04",
+      "targetDate": "2026-12-07",
+      "direction": "down",
+      "confidence": 54,
+      "summary": "传媒跟随创业板重挫，低置信看跌",
+      "reasons": [
+        "今日估值 -2.34%，自日内高点 +0.71% 回撤 3.05pp，收在日内低位（低点 -2.68%）",
+        "持仓 5 涨 / 60 跌，下跌占比 92%，世纪华通 -2.86%、昆仑万维 -3.64%",
+        "传媒/影视/游戏随创业板走弱，按规则跟随大盘；ent 历史胜率低，置信度压至 54"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2552957",
+        "https://m.jrj.com.cn/madapter/stock/2026/12/04134759381682.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1796366387403,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-04",
+      "targetDate": "2026-12-07",
+      "direction": "down",
+      "confidence": 53,
+      "summary": "无差别抛售拖累煤炭，库存去化难敌弱势，看跌",
+      "reasons": [
+        "今日估值 -2.00%，持仓 31 只全部下跌，兖矿能源 -3.47%、中煤能源 -2.90%",
+        "秦皇岛港库存 577 万吨（日 -1.37%、周 -7.53%）持续去化，焦煤现货四连涨，但动力煤现货仅持稳",
+        "煤炭指数以动力煤龙头为主，焦煤反弹传导有限；价格在 MA5/MA20 下方（-1.93% / -3.47%），未命中反转触发"
+      ],
+      "sources": [
+        "https://finance.sina.com.cn/money/future/indu/2026-12-04/doc-inkaxnvn8660524.shtml",
+        "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtck8644786.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1796366387500,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-07",
+      "targetDate": "2026-12-08",
+      "direction": "down",
+      "confidence": 59,
+      "summary": "AI 链三连跌，反弹乏力，顺势看跌",
+      "reasons": [
+        "14:38 估值 -2.41%，日内最高 +0.81% 后回撤 3.21pp，反弹乏力",
+        "持仓 13 涨 / 40 跌，下跌占比 75%，新易盛 -8.42%、中际旭创 -7.14%",
+        "OpenAI 营收不及预期余波未平，通信 -4.05%、电子 -3.60%，科技资金持续流出",
+        "近 3 日 -6.55%，未达 -15% 反转阈值；弱势中不赌反弹"
+      ],
+      "sources": [
+        "https://m.jrj.com.cn/madapter/stock/2026/12/04134759381682.shtml",
+        "https://aikanpan.top/review/2026-12-07/"
+      ],
+      "model": "opencode",
+      "createdAt": 1796625539091,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-07",
+      "targetDate": "2026-12-08",
+      "direction": "down",
+      "confidence": 58,
+      "summary": "锂电龙头独木难支，持仓 82% 下跌，看跌",
+      "reasons": [
+        "14:38 估值 -1.01%，日内最高 +0.29% 后回落，收在低位附近（低点 -1.79%）",
+        "持仓 12 涨 / 55 跌，下跌占比 82%，三花智控 -1.79%、亿纬锂能 -1.29%",
+        "比亚迪 +2.11%、宁德时代 +0.21% 独木难支，电力设备板块 -0.96%",
+        "收盘低于 MA20 5.27%，但未触及 MA5 -5% 的反转阈值，按规则顺势"
+      ],
+      "sources": [
+        "https://aikanpan.top/review/2026-12-07/",
+        "https://www.nbd.com.cn/articles/2026-12-07/4671575.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796625539182,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-07",
+      "targetDate": "2026-12-08",
+      "direction": "down",
+      "confidence": 58,
+      "summary": "高位再跳水 4.8pp，三日 -7.8%，看跌",
+      "reasons": [
+        "14:38 估值 -0.96%，日内最高 +3.80% 后回撤 4.77pp，连续第二日冲高回落",
+        "持仓 4 涨 / 12 跌，天创时尚 -7.73%，新泉股份仅 +0.60%",
+        "近 3 日 -7.82%，为五只中跌幅最大；未达 -15% 反转阈值，按规则顺势"
+      ],
+      "sources": [
+        "https://aikanpan.top/review/2026-12-07/"
+      ],
+      "model": "opencode",
+      "createdAt": 1796625539273,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-07",
+      "targetDate": "2026-12-08",
+      "direction": "up",
+      "confidence": 57,
+      "summary": "寒潮 + 港口去库，煤炭逆势走强，看涨",
+      "reasons": [
+        "14:38 估值 +1.63%，日内最低 -0.47% 后单边拉升，尾盘接近日内高点",
+        "持仓 22 涨 / 8 跌，上涨占比 73%，广汇能源 +5.75%、陕西煤业 +3.08%、兖矿能源 +2.45%",
+        "寒潮黄色预警持续至 12-09，环渤海港库存周降 7.3%、秦港 Q5500 报 1016 元/吨企稳，取暖需求支撑",
+        "煤炭板块 +1.3% 逆势领涨，油价走强强化能源避险主线"
+      ],
+      "sources": [
+        "https://www.fx168news.com/article/1122971",
+        "https://coal.mysteel.com/a/26120710/0B2DD390384B82F4.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796625539459,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-07",
+      "targetDate": "2026-12-08",
+      "direction": "down",
+      "confidence": 52,
+      "summary": "跟随创业板方向，传媒未转强，低置信看跌",
+      "reasons": [
+        "反转触发：ent 特殊规则——今日自身估值 +0.48%，但创业板 -2.76%、传媒 -0.75%，且持仓广度 42% < 70%，不满足独立走强条件，按规则反向跟随大盘",
+        "14:38 估值 +0.48%，但持仓 27 涨 / 37 跌，广度仅 42%，未达 70% 独立走强门槛",
+        "传媒板块 -0.75%、创业板 -2.76%，按 ent 规则跟随大盘方向",
+        "中国中免 +1.14%、分众传媒 +4.13% 有结构性亮点，但不足以单独看多；历史胜率低，置信度 52"
+      ],
+      "sources": [
+        "https://aikanpan.top/review/2026-12-07/",
+        "https://finance.eastmoney.com/a/202612073948795810.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796625552238,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-08",
+      "targetDate": "2026-12-09",
+      "direction": "up",
+      "confidence": 58,
+      "summary": "尾盘走强+持仓85%上涨，反弹延续",
+      "reasons": [
+        "12-08估值+2.03%，自日内低点-2.12%拉升4.15pp，距日内高点仅0.03pp",
+        "持仓45涨/8跌（85%），海光+5.59%、澜起+3.85%接棒",
+        "沪指+1.20%、科创50+2.99%，超5100股上涨，隔夜美股芯片反弹"
+      ],
+      "sources": [
+        "https://www.nbd.com.cn/articles/2026-12-08/4672477.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796711822026,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-08",
+      "targetDate": "2026-12-09",
+      "direction": "up",
+      "confidence": 57,
+      "summary": "低点拉升2.23pp，持仓93%上涨，修复延续",
+      "reasons": [
+        "12-08估值+1.55%，自-0.68%低点拉升2.23pp，尾盘收在高位",
+        "持仓62涨/5跌（93%），覆盖96.7%，锂电链随大盘修复",
+        "创业板+1.62%，但净值仍在MA20下方2.68%，属超跌修复"
+      ],
+      "sources": [
+        "https://www.nbd.com.cn/articles/2026-12-08/4672477.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796711822121,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-08",
+      "targetDate": "2026-12-09",
+      "direction": "up",
+      "confidence": 55,
+      "summary": "持仓15涨1跌，但单日+4.79%后有获利压力",
+      "reasons": [
+        "12-08估值+4.79%，持仓15涨/1跌，加权贡献4.93pp",
+        "机器人、核聚变、大飞机题材领涨，制造升级受益",
+        "日内自+6.04%回落1.26pp，单日涨幅偏大，次日冲高回落风险上升"
+      ],
+      "sources": [
+        "https://www.nbd.com.cn/articles/2026-12-08/4672477.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796711822218,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-08",
+      "targetDate": "2026-12-09",
+      "direction": "up",
+      "confidence": 56,
+      "summary": "跟随大盘，传媒消费情绪修复但贴近MA20",
+      "reasons": [
+        "12-08估值+2.82%收在日内最高，持仓62涨/4跌（94%）",
+        "创业板+1.62%同向且持仓广度>70%，按规则跟随大盘",
+        "净值距MA20仅+0.08%，历史上ent胜率偏低，置信度下调"
+      ],
+      "sources": [
+        "https://k.sina.cn/article_7095179294_1a6e7d81e06802u66o.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796711822313,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-08",
+      "targetDate": "2026-12-09",
+      "direction": "up",
+      "confidence": 61,
+      "summary": "煤价企稳+港口去库，寒潮补库预期支撑",
+      "reasons": [
+        "12-08估值+2.11%，持仓30涨/1跌，收在日内高点附近（回撤0.07pp）",
+        "秦皇岛Q5500报1012元/吨环比+1，环渤海四港库存2452万吨周降6.33%",
+        "寒潮黄色预警至12-09，电厂补库预期；但终端日耗回落，涨幅或受限"
+      ],
+      "sources": [
+        "https://www.cfi.net.cn/p20261206000038.html",
+        "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatrpa6853705.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1796711822416,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-09",
+      "targetDate": "2026-12-10",
+      "direction": "up",
+      "confidence": 53,
+      "summary": "算力芯片独强但内部分化，弱延续",
+      "reasons": [
+        "12-09估值+0.26%，科创50+1.21%，海光+5.63%、中科曙光+4.84%、摩尔线程+10%支撑",
+        "持仓22涨/30跌（下跌58%，未达70%反转阈值），估值收在MA5上方0.07%",
+        "全市场超4800股下跌、创业板-1.20%，且12-10 03:00联储点阵图事件风险"
+      ],
+      "sources": [
+        "https://finance.eastmoney.com/news/1345,202612093951013155.html",
+        "https://www.cls.cn/detail/2557015"
+      ],
+      "model": "opencode",
+      "createdAt": 1796798951946,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-09",
+      "targetDate": "2026-12-10",
+      "direction": "down",
+      "confidence": 59,
+      "summary": "持仓81%下跌，新能源链弱势延续",
+      "reasons": [
+        "12-09估值-0.77%，持仓13涨/54跌（81%下跌），加权贡献-0.74pp",
+        "创业板-1.20%，净值位于MA20下方3.0%，12-08反弹未能延续",
+        "锂电链缺乏独立催化，联储决议前成长股承压"
+      ],
+      "sources": [
+        "https://finance.eastmoney.com/news/1345,202612093951013155.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796798952062,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-09",
+      "targetDate": "2026-12-10",
+      "direction": "up",
+      "confidence": 54,
+      "summary": "机器人链续强，但两日+8%后涨幅或收窄",
+      "reasons": [
+        "12-09估值+2.55%，持仓11涨/5跌，机器人、电机、执行器题材走强",
+        "12-08 +5.47%、12-09 +2.55%，两日累计+8.1%，偏离MA5 +4.59%逼近5%阈值",
+        "全市场普跌、联储决议前风险偏好收缩，次日冲高回落风险上升"
+      ],
+      "sources": [
+        "https://finance.eastmoney.com/news/1345,202612093951013155.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796798952173,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-09",
+      "targetDate": "2026-12-10",
+      "direction": "down",
+      "confidence": 54,
+      "summary": "跟随大盘，传媒零售走弱且贴近MA20",
+      "reasons": [
+        "12-09估值-0.58%，持仓15涨/50跌（77%下跌），传媒、零售、教育走弱",
+        "创业板-1.20%同向，按ent规则跟随大盘方向",
+        "净值距MA20仅+0.09%，缺乏独立上行催化，历史胜率偏低"
+      ],
+      "sources": [
+        "https://finance.eastmoney.com/news/1345,202612093951013155.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796798952285,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-09",
+      "targetDate": "2026-12-10",
+      "direction": "up",
+      "confidence": 57,
+      "summary": "煤价企稳+港口去库，防御属性占优",
+      "reasons": [
+        "12-09估值+0.21%，收在MA5上方1.66%，大盘普跌中相对抗跌",
+        "秦皇岛Q5500报1018元/吨(+1)，环渤海八港库存2396万吨继续去化，寒潮抬升日耗",
+        "终端库存偏高、采购以长协刚需为主，涨幅受限"
+      ],
+      "sources": [
+        "https://coal.mysteel.com/a/26120909/1B35953B9E8C2350.html",
+        "https://www.china5e.com/news/news-1213084-1.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796798952387,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-10",
+      "targetDate": "2026-12-11",
+      "direction": "down",
+      "confidence": 54,
+      "summary": "冲高回落长上影，算力芯片午后走弱",
+      "reasons": [
+        "反转触发：估值自日内高点+2.65%回撤2.61pp（≥1.5pp阈值），收盘仅+0.04%，典型长上影",
+        "持仓24涨/29跌，科创50盘中一度+6%+、收盘仅+0.44%，芯片链午后集体回落",
+        "联储点阵图上修至2027年再加两次，长久期AI估值承压"
+      ],
+      "sources": [
+        "https://emwap.eastmoney.com/a/202612103952270477.html",
+        "https://finance.cnr.cn/ycbd/20261210/t20261210_527899195.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1796893145902,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-10",
+      "targetDate": "2026-12-11",
+      "direction": "up",
+      "confidence": 56,
+      "summary": "持仓85%上涨，放量反弹延续",
+      "reasons": [
+        "12-10估值+1.30%，持仓57涨/10跌（85%），加权贡献+1.28pp",
+        "创业板+1.52%、全市场4600+股上涨，成交1.67万亿放量2455亿",
+        "净值回到MA5上方0.96%，但仍低于MA10/MA20，属超跌修复"
+      ],
+      "sources": [
+        "https://emwap.eastmoney.com/a/202612103952270477.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796893145995,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-10",
+      "targetDate": "2026-12-11",
+      "direction": "down",
+      "confidence": 54,
+      "summary": "两日大涨后动能减弱，高位震荡",
+      "reasons": [
+        "12-10估值-0.14%，持仓8涨/8跌，加权贡献-0.11pp，冲高后回落",
+        "12-08、12-09累计+7.6%后动能减弱，偏离MA20 +9.29%",
+        "联储点阵图偏鹰，高估值制造/机器人方向承压"
+      ],
+      "sources": [
+        "https://emwap.eastmoney.com/a/202612103952270477.html",
+        "https://finance.cnr.cn/ycbd/20261210/t20261210_527899195.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1796893146087,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-10",
+      "targetDate": "2026-12-11",
+      "direction": "up",
+      "confidence": 57,
+      "summary": "大消费领涨，持仓91%上涨，跟随大盘",
+      "reasons": [
+        "12-10估值+2.44%，持仓59涨/6跌（91%），收在日内高点附近（回撤0.30pp）",
+        "旅游酒店、食品饮料领涨，西安饮食7天5板、会稽山4连板",
+        "创业板+1.52%同向且广度>70%，按规则跟随；中央经济工作会议临近，内需政策预期偏暖"
+      ],
+      "sources": [
+        "https://emwap.eastmoney.com/a/202612103952270477.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796893146177,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-10",
+      "targetDate": "2026-12-11",
+      "direction": "up",
+      "confidence": 60,
+      "summary": "煤价稳中有升，防御属性占优",
+      "reasons": [
+        "12-10估值+0.48%，持仓23涨/7跌（77%），收在日内最高",
+        "CCI5500报1017元/吨周涨2元，环渤海港口库存继续回落，寒潮抬升日耗",
+        "高股息防御属性，在成长股冲高回落时相对占优"
+      ],
+      "sources": [
+        "https://m.sohu.com/a/1111899178_121157270",
+        "https://www.cctd.com.cn/index.php?m=content&c=index&a=lists&catid=520"
+      ],
+      "model": "opencode",
+      "createdAt": 1796893146269,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-11",
+      "targetDate": "2026-12-14",
+      "direction": "down",
+      "confidence": 58,
+      "summary": "算力硬件继续调整，持仓85%下跌",
+      "reasons": [
+        "12-11估值-2.25%，持仓8涨/45跌（85%下跌），加权贡献-2.23pp",
+        "科创50 -2.88%，算力硬件、半导体、CPO领跌，净值跌破MA5/MA10",
+        "中央经济工作会议提"
+      ],
+      "sources": [
+        "https://www.nbd.com.cn/articles/2026-12-11/4675477.html",
+        "https://m.cheaa.com/n_detail/w_662908.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796971946216,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-11",
+      "targetDate": "2026-12-14",
+      "direction": "up",
+      "confidence": 56,
+      "summary": "低点拉升2.27pp，新能源链相对抗跌",
+      "reasons": [
+        "12-11估值+0.32%，自日内低点-1.95%拉升2.27pp，收在日内高位",
+        "创业板-0.66%背景下新能源链相对抗跌，净值回到MA5上方0.85%",
+        "中央经济工作会议强调扩大内需、优化消费品以旧换新，需求预期偏暖"
+      ],
+      "sources": [
+        "https://www.nbd.com.cn/articles/2026-12-11/4675477.html",
+        "https://m.cheaa.com/n_detail/w_662908.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796971946311,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-11",
+      "targetDate": "2026-12-14",
+      "direction": "up",
+      "confidence": 59,
+      "summary": "机器人链尾盘走强，但高位波动加大",
+      "reasons": [
+        "12-11估值+1.75%，持仓12涨/4跌（75%），加权贡献+1.74pp",
+        "自日内低点-3.27%拉升5.02pp，机器人、电机链尾盘走强",
+        "偏离MA20 +10.34%，日内自+2.88%回落1.13pp，追高需谨慎"
+      ],
+      "sources": [
+        "https://www.nbd.com.cn/articles/2026-12-11/4675477.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796971946402,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-11",
+      "targetDate": "2026-12-14",
+      "direction": "up",
+      "confidence": 56,
+      "summary": "文旅消费政策点名，收在日内高位",
+      "reasons": [
+        "12-11估值+0.32%，持仓40涨/24跌（62.5%），收在日内高点附近（回撤0.18pp）",
+        "中央经济工作会议点名文旅康养、体验消费、服务消费，直接利好娱乐主题",
+        "创业板-0.66%但传媒消费相对强势；持仓广度未达70%，置信度下调"
+      ],
+      "sources": [
+        "https://m.sohu.com/a/1113041055_121627717",
+        "https://m.cheaa.com/n_detail/w_662908.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1796971946496,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-11",
+      "targetDate": "2026-12-14",
+      "direction": "up",
+      "confidence": 60,
+      "summary": "煤价高位企稳，防御属性占优",
+      "reasons": [
+        "12-11估值+0.34%，持仓22涨/8跌（73%），收在MA5上方0.94%",
+        "秦港Q5500报1015-1030元/吨，环渤海港口库存继续去化，寒潮支撑日耗",
+        "成长股调整、资金偏防御，高股息煤炭相对占优"
+      ],
+      "sources": [
+        "https://coal.mysteel.com/a/26120909/1B35953B9E8C2350.html",
+        "https://www.cctd.com.cn/index.php?m=content&c=index&a=lists&catid=520"
+      ],
+      "model": "opencode",
+      "createdAt": 1796971946590,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-14",
+      "targetDate": "2026-12-15",
+      "direction": "down",
+      "confidence": 57,
+      "summary": "算力链继续调整，资金转向大消费",
+      "reasons": [
+        "12-14估值-0.33%，持仓23涨/30跌，尾盘自+0.81%回落1.14pp",
+        "科创50 -1.10%，半导体、CPO、HBM领跌，净值处于MA5/MA10下方",
+        "中央经济工作会议后资金转向大消费/防御，科技缺乏增量资金"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2559567",
+        "https://stock.eastmoney.com/a/cdpfx.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797234166018,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-14",
+      "targetDate": "2026-12-15",
+      "direction": "up",
+      "confidence": 57,
+      "summary": "持仓75%上涨，新能源链延续修复",
+      "reasons": [
+        "12-14估值+1.78%，持仓50涨/17跌（75%），加权贡献+1.77pp",
+        "创业板+0.25%，净值站上MA5（+1.81%）、MA20（+0.87%）",
+        "12-15公布11月社零预期1.0%（前值0.4%）、工业增加值预期5.0%，数据端偏暖"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2559567",
+        "https://m.yicai.com/news/103480119.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797234166107,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-14",
+      "targetDate": "2026-12-15",
+      "direction": "down",
+      "confidence": 53,
+      "summary": "冲高回落长上影，高位获利压力显现",
+      "reasons": [
+        "反转触发：估值自日内高点+4.06%回撤2.39pp（≥1.5pp阈值），收盘+1.66%",
+        "持仓10涨/6跌，加权贡献+1.61pp，偏离MA20 +10.78%，累计涨幅偏大",
+        "机器人链高位波动加剧，明日工业数据兑现前资金或先兑现"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2559567"
+      ],
+      "model": "opencode",
+      "createdAt": 1797234166202,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-14",
+      "targetDate": "2026-12-15",
+      "direction": "up",
+      "confidence": 53,
+      "summary": "跟随大盘，消费政策与社零预期支撑",
+      "reasons": [
+        "12-14估值+0.22%，持仓31涨/33跌（48%），收在MA5上方1.04%",
+        "创业板+0.25%同向，按ent规则跟随大盘；持仓广度未达70%，置信度压低",
+        "中央经济工作会议点名文旅康养/体验消费，12-15社零数据预期改善"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2559567",
+        "https://m.yicai.com/news/103480119.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797234166295,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-14",
+      "targetDate": "2026-12-15",
+      "direction": "up",
+      "confidence": 61,
+      "summary": "港口去库+寒潮，煤价高位偏强",
+      "reasons": [
+        "12-14估值+0.98%，持仓25涨/6跌（81%），收在MA5上方1.36%",
+        "秦皇岛港煤炭库存566万吨，周环比下降9.58%，环渤海继续去库",
+        "寒潮抬升日耗，高股息防御属性在科技调整期占优"
+      ],
+      "sources": [
+        "https://www.sxcoal.com/news",
+        "https://www.cctd.com.cn/"
+      ],
+      "model": "opencode",
+      "createdAt": 1797234166384,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-15",
+      "targetDate": "2026-12-16",
+      "direction": "up",
+      "confidence": 54,
+      "summary": "低点拉升1.74pp，科创50企稳反弹",
+      "reasons": [
+        "12-15估值+0.57%，自日内低点-1.16%拉升1.74pp，收在日内高位附近",
+        "科创50 +0.80%，持仓26涨/27跌，算力链止跌；但净值仍在MA5/MA10下方",
+        "央行9000亿元流动性投放落地，年末资金面偏暖"
+      ],
+      "sources": [
+        "https://finance.cnr.cn/ycbd/20261215/t20261215_527904035.shtml",
+        "https://stock.eastmoney.com/a/cdpfx.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797321732180,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-15",
+      "targetDate": "2026-12-16",
+      "direction": "up",
+      "confidence": 58,
+      "summary": "持仓70%上涨，新能源链延续修复",
+      "reasons": [
+        "12-15估值+0.31%，持仓46涨/20跌（70%），加权贡献+0.29pp",
+        "净值站上MA5/MA10/MA20，累计5日+2.5%，趋势转稳",
+        "11月社零累计+1.0%、汽车以外消费改善，新能源车需求预期平稳"
+      ],
+      "sources": [
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+        "https://stock.eastmoney.com/a/cdpfx.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797321732281,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-15",
+      "targetDate": "2026-12-16",
+      "direction": "up",
+      "confidence": 55,
+      "summary": "机器人链强势，但日内波动显著加大",
+      "reasons": [
+        "12-15估值+3.06%，持仓12涨/4跌（75%），加权贡献+3.05pp",
+        "自日内低点-2.42%拉升5.48pp，收在MA5上方2.85%，趋势仍向上",
+        "自日内高点+5.68%回撤2.61pp，长上影明显；前期两次类似回撤均被买回，按顺势处理"
+      ],
+      "sources": [
+        "https://stock.eastmoney.com/a/cdpfx.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797321732374,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-15",
+      "targetDate": "2026-12-16",
+      "direction": "down",
+      "confidence": 57,
+      "summary": "传媒娱乐走弱，持仓79%下跌",
+      "reasons": [
+        "12-15估值-1.15%，持仓14涨/52跌（79%下跌），加权贡献-0.97pp",
+        "传媒/娱乐板块回调，净值跌破MA5（-0.20%），按ent规则跟随板块方向",
+        "消费数据仅温和改善（1-11月社零+1.0%），不足以支撑娱乐独立走强"
+      ],
+      "sources": [
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+        "https://stock.eastmoney.com/a/cdpfx.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797321732468,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-15",
+      "targetDate": "2026-12-16",
+      "direction": "up",
+      "confidence": 61,
+      "summary": "港口去库+寒潮，煤价高位偏强",
+      "reasons": [
+        "12-15估值+0.60%，持仓22涨/8跌（73%），收在MA5上方1.36%",
+        "秦皇岛港煤炭库存566万吨、周环比-9.58%，环渤海继续去库",
+        "寒潮抬升日耗，高股息防御属性仍占优"
+      ],
+      "sources": [
+        "https://www.sxcoal.com/news",
+        "https://www.cctd.com.cn/"
+      ],
+      "model": "opencode",
+      "createdAt": 1797321732560,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-16",
+      "targetDate": "2026-12-17",
+      "direction": "up",
+      "confidence": 57,
+      "summary": "算力硬件领涨，持仓74%上涨",
+      "reasons": [
+        "12-16估值+1.86%，持仓39涨/14跌（74%），自-1.4%低点拉升3.26pp",
+        "CPO/算力链领涨：源杰17.8亿订单、海光深算四号、国产超节点发布；净值重回MA5上方1.28%",
+        "科创50自日内高点回撤2.02pp，尾盘有分歧，置信度不宜高"
+      ],
+      "sources": [
+        "https://www.nbd.com.cn/articles/2026-12-16/4679681.html",
+        "https://www.cls.cn/detail/2563499"
+      ],
+      "model": "opencode",
+      "createdAt": 1797403762829,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-16",
+      "targetDate": "2026-12-17",
+      "direction": "up",
+      "confidence": 59,
+      "summary": "锂价大涨，新能源链站上全部均线",
+      "reasons": [
+        "12-16估值+1.12%，持仓48涨/19跌（72%），加权贡献+1.12pp",
+        "碳酸锂期货盘中涨超5%至88980元/吨，锂矿、能源金属走强",
+        "净值站上MA5/MA10/MA20，创业板+1.42%，成长风格回暖"
+      ],
+      "sources": [
+        "https://stock.10jqka.com.cn/20261216/c682936772.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1797403762921,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-16",
+      "targetDate": "2026-12-17",
+      "direction": "up",
+      "confidence": 59,
+      "summary": "人形机器人活跃，持仓88%上涨",
+      "reasons": [
+        "12-16估值+2.27%，持仓14涨/2跌（88%），自-0.87%低点拉升3.13pp",
+        "人形机器人活跃：首开股份3连板、鸣志电器涨停；特斯拉2027Q4量产指引",
+        "偏离MA20 +12.15%，高位波动大，控制置信度"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2563499"
+      ],
+      "model": "opencode",
+      "createdAt": 1797403763015,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-16",
+      "targetDate": "2026-12-17",
+      "direction": "down",
+      "confidence": 57,
+      "summary": "旅游零售领跌，持仓81%下跌",
+      "reasons": [
+        "12-16估值-0.80%，持仓12涨/52跌（81%下跌），加权贡献-0.71pp",
+        "旅游酒店、零售、餐饮领跌，西安饮食、峨眉山A跌停，消费资金兑现",
+        "净值跌破MA5（-1.10%），按ent规则跟随板块下行"
+      ],
+      "sources": [
+        "https://stock.10jqka.com.cn/20261216/c682936772.shtml",
+        "https://www.cls.cn/detail/2563499"
+      ],
+      "model": "opencode",
+      "createdAt": 1797403763109,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-16",
+      "targetDate": "2026-12-17",
+      "direction": "up",
+      "confidence": 59,
+      "summary": "煤炭8连涨，寒潮+低库存支撑",
+      "reasons": [
+        "12-16估值+1.79%，持仓20涨/10跌，收在MA5上方2.25%",
+        "中证煤炭8连涨；秦港Q5500报1023元/吨周涨11元，港口库存创近五年同期最低",
+        "全国最大电力负荷14.53亿千瓦创度冬极值；焦炭首轮提涨50-55元/吨落地"
+      ],
+      "sources": [
+        "https://finance.eastmoney.com/news/11139,202612163956738011.html",
+        "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkehukt1899096.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1797403763199,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-17",
+      "targetDate": "2026-12-18",
+      "direction": "up",
+      "confidence": 54,
+      "summary": "算力订单催化，但冲高回落需防分歧",
+      "reasons": [
+        "12-17估值+0.81%，持仓27涨/26跌，加权贡献+0.78pp；自日内高点+2.46%回撤1.65pp",
+        "光模块订单能见度提升：中际旭创确认主要客户订单基本覆盖2027全年、部分客户给出2028指引；源杰连续落地约18亿元大单",
+        "字节发布世界模型Seed-World1.0、豆包日均Token超400万亿；创业板+0.31%，净值站上MA5/MA20（+1.90%/+3.04%）；回撤未按反转处理，压低置信度"
+      ],
+      "sources": [
+        "https://feng.ifeng.com/c/8yveMG5tcdq",
+        "https://www.nbd.com.cn/articles/2026-12-17/4680663.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797491304133,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-17",
+      "targetDate": "2026-12-18",
+      "direction": "down",
+      "confidence": 56,
+      "summary": "持仓77%下跌，锂矿强但电池链回落",
+      "reasons": [
+        "12-17估值-0.60%，持仓15涨/50跌（77%下跌），加权贡献-0.60pp",
+        "创业板+0.31%但内部极致分化：锂矿/能源金属活跃，电池链多数回落",
+        "5日累计+2.61%后首日回落，净值仍在MA5上方0.58%，短线动能转弱；津巴布韦锂精矿出口禁令是潜在支撑"
+      ],
+      "sources": [
+        "https://caifuhao.eastmoney.com/news/20261217115737040213160",
+        "https://www.gelonghui.com/live/2815519"
+      ],
+      "model": "opencode",
+      "createdAt": 1797491304230,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-17",
+      "targetDate": "2026-12-18",
+      "direction": "up",
+      "confidence": 55,
+      "summary": "机器人链延续强势，但高位波动加剧",
+      "reasons": [
+        "12-17估值+1.71%，持仓10涨/6跌（62.5%），加权贡献+1.73pp",
+        "机器人链活跃：首开股份4连板、鸣志电器2连板，特斯拉Optimus催化持续",
+        "自日内高点+4.37%回撤2.67pp，偏离MA20 +11.48%；连续多日冲高回落均被买回，按顺势处理并压低置信度"
+      ],
+      "sources": [
+        "https://caifuhao.eastmoney.com/news/20261217115737040213160",
+        "https://www.gelonghui.com/live/2815519"
+      ],
+      "model": "opencode",
+      "createdAt": 1797491304334,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-17",
+      "targetDate": "2026-12-18",
+      "direction": "down",
+      "confidence": 57,
+      "summary": "影视旅游零售续跌，持仓67%下跌",
+      "reasons": [
+        "12-17估值-0.57%，持仓21涨/42跌（67%下跌），加权贡献-0.53pp",
+        "影视院线、旅游酒店、零售继续走弱；已连续3日下跌（12-15 -1.08、12-16 -0.75）",
+        "创业板+0.31%但传媒消费板块同向走弱，按ent规则跟随板块向下；净值跌破MA5（-1.27%）"
+      ],
+      "sources": [
+        "https://caifuhao.eastmoney.com/news/20261217115737040213160",
+        "https://www.gelonghui.com/live/2815519"
+      ],
+      "model": "opencode",
+      "createdAt": 1797491304431,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-17",
+      "targetDate": "2026-12-18",
+      "direction": "down",
+      "confidence": 55,
+      "summary": "八连涨后首次回调，收在日内低位",
+      "reasons": [
+        "12-17估值-0.54%，持仓3涨/27跌（90%下跌），中证煤炭指数-0.55%，结束连涨",
+        "自日内高点+0.91%回撤1.45pp，收盘接近日内低点，股票端获利回吐",
+        "现货仍强：秦港5500大卡1045元/吨创年内新高，17-19日新一轮雨雪；但短线动能转弱，按顺势处理，置信度55"
+      ],
+      "sources": [
+        "https://finance.eastmoney.com/a/202612173957342169.html",
+        "https://china5e.com/news/news-1213487-1.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797491304529,
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-21",
+      "direction": "up",
+      "confidence": 62,
+      "summary": "【12:06午间补录】数据要素+网络安全领涨，持仓87%上涨",
+      "reasons": [
+        "反转触发：12-18 实际 -1.21% 后，12-21 上午估值 +1.74%，持仓 46 涨/7 跌（上涨占比 87%，≥70% 阈值），站上 MA5 上方 1.35%",
+        "国家数据局就《国家数据基础设施建设行动计划》征求意见，后量子密码、数据安全、软件开发领涨；美股 12-18 纳指 +1.92%",
+        "上午自日内低点 +0.33% 单边上行，收在日内高点附近（回撤 0.16pp），未见前几日的冲高回落",
+        "【12:06 午间补录】本条为 12-21 午间休市时补录，含上午盘面信息，与盘前预测口径不同"
+      ],
+      "sources": [
+        "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweca3091794.shtml",
+        "https://www.cls.cn/detail/2567305"
+      ],
+      "model": "opencode",
+      "createdAt": 1797826078410,
+      "backfill": true,
+      "backfillNote": "12:06 午间补录，含上午盘面信息",
+      "strategy": "classic"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-21",
+      "direction": "up",
+      "confidence": 64,
+      "summary": "【12:06午间补录】持仓94%上涨，锂矿与电池链同步修复",
+      "reasons": [
+        "反转触发：12-18 实际 -1.30% 后，12-21 上午估值 +2.20%，持仓 63 涨/4 跌（上涨占比 94%，≥70% 阈值），收在日内最高（回撤 0.00pp）",
+        "锂矿/能源金属续强，津巴布韦 2027 年 1 月起禁止锂精矿出口；储能与电池链同步修复",
+        "自日内低点 +0.70% 拉升 1.50pp，重新站上 MA5/MA20（+0.90%/+2.45%）",
+        "【12:06 午间补录】本条为 12-21 午间休市时补录，含上午盘面信息，与盘前预测口径不同"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2567305",
+        "https://cn.investing.com/news/stock-market-news/article-3722163"
+      ],
+      "model": "opencode",
+      "createdAt": 1797826078410,
+      "backfill": true,
+      "backfillNote": "12:06 午间补录，含上午盘面信息",
+      "strategy": "classic"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-21",
+      "direction": "up",
+      "confidence": 58,
+      "summary": "【12:06午间补录】机器人链超跌反弹，持仓16涨0跌",
+      "reasons": [
+        "反转触发：12-18 实际 -6.95% 急跌后，12-21 上午估值 +4.87%，持仓 16 涨/0 跌（100%，≥70% 阈值），自日内低点 +0.51% 拉升 4.36pp",
+        "机器人链超跌修复：12-18 北特科技从历史新高跌停、板块集中补跌，今日减速器/丝杠方向反弹",
+        "属超跌反弹而非新趋势，12-18 单日 -6.95% 说明波动极大，置信度压到 58",
+        "【12:06 午间补录】本条为 12-21 午间休市时补录，含上午盘面信息，与盘前预测口径不同"
+      ],
+      "sources": [
+        "https://www.cls.cn/detail/2566156",
+        "https://www.cls.cn/detail/2567305"
+      ],
+      "model": "opencode",
+      "createdAt": 1797826078410,
+      "backfill": true,
+      "backfillNote": "12:06 午间补录，含上午盘面信息",
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-21",
+      "direction": "up",
+      "confidence": 60,
+      "summary": "【12:06午间补录】影视旅游走强，持仓80%上涨",
+      "reasons": [
+        "反转触发：12-18 实际 -0.74% 后，12-21 上午估值 +2.92%，持仓 51 涨/13 跌（上涨占比 80%，≥70% 阈值），收在日内高位（回撤 0.25pp）",
+        "影视传媒、旅游酒店走强，峨眉山A、凯撒旅业涨停；商务部再提扩内需、培育文旅康养与体验消费",
+        "自日内低点 +0.63% 拉升 2.29pp，净值重回 MA5 上方 1.49%",
+        "【12:06 午间补录】本条为 12-21 午间休市时补录，含上午盘面信息，与盘前预测口径不同"
+      ],
+      "sources": [
+        "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweca3091794.shtml",
+        "https://www.cls.cn/detail/2567305"
+      ],
+      "model": "opencode",
+      "createdAt": 1797826078410,
+      "backfill": true,
+      "backfillNote": "12:06 午间补录，含上午盘面信息",
+      "strategy": "classic"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-21",
+      "direction": "down",
+      "confidence": 58,
+      "summary": "【12:06午间补录】煤炭连续第三日走弱，持仓79%下跌",
+      "reasons": [
+        "反转触发：12-18 实际 +0.18% 后，12-21 上午估值 -0.43%，持仓 5 涨/19 跌（下跌占比 79%，≥70% 阈值），自日内高点 +1.43% 回撤 1.86pp（≥1.5pp 阈值）",
+        "煤炭连续第 3 个交易日走弱（12-17 -0.50、12-18 +0.18、12-21 上午 -0.43），现货仍强但股票端持续兑现",
+        "净值回落至 MA5 附近（-0.08%），红利防御属性在科技反弹日被冷落",
+        "【12:06 午间补录】本条为 12-21 午间休市时补录，含上午盘面信息，与盘前预测口径不同"
+      ],
+      "sources": [
+        "https://www.gelonghui.com/live/2818006",
+        "https://finance.eastmoney.com/a/202612173957342169.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797826078410,
+      "backfill": true,
+      "backfillNote": "12:06 午间补录，含上午盘面信息",
+      "strategy": "classic"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 63,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +0.59%，持仓 45 涨 / 8 跌（加权 +0.64%）",
+        "趋势读数：偏离 MA5 +0.44%、MA20 +1.51%；近3日 +0.25%、近5日 +2.60%；日内自高点回撤 1.30pp",
+        "命中信号：breadthStrong(up)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797835500452
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 63,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +1.73%，持仓 62 涨 / 5 跌（加权 +1.70%）",
+        "趋势读数：偏离 MA5 +0.53%、MA20 +2.00%；近3日 -0.23%、近5日 +1.08%；日内自高点回撤 0.47pp",
+        "命中信号：breadthStrong(up)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797835500452
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 58,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +4.02%，持仓 16 涨 / 0 跌（加权 +3.99%）",
+        "趋势读数：偏离 MA5 -0.10%、MA20 +5.99%；近3日 -0.81%、近5日 +2.72%；日内自高点回撤 0.84pp",
+        "命中信号：intradayRamp(up)、breadthStrong(up)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797835500452
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 55,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +2.68%，持仓 57 涨 / 8 跌（加权 +2.32%）",
+        "趋势读数：偏离 MA5 +1.30%、MA20 +2.39%；近3日 +1.38%、近5日 -0.45%；日内自高点回撤 0.49pp",
+        "命中信号：intradayRamp(up)、breadthStrong(up)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797835500452
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 58,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -0.57%，持仓 6 涨 / 22 跌（加权 -0.66%）",
+        "趋势读数：偏离 MA5 -0.19%、MA20 +3.32%；近3日 -0.89%、近5日 +1.47%；日内自高点回撤 2.00pp",
+        "命中信号：intradayFade(down)、breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797835500452
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "classic",
+      "direction": "up",
+      "confidence": 56,
+      "summary": "持仓广度85%但权重股走弱，顺势看涨但压低置信",
+      "reasons": [
+        "12-21 估值 +0.57%，持仓 45 涨 / 8 跌（85% 上涨），加权贡献 +0.68pp；创业板 +1.02%",
+        "前五大权重全部下跌：寒武纪 -2.76%、海光 -4.01%、澜起 -1.54%、中际旭创 -1.60%、新易盛 -1.08%，合计拖累约 -0.88pp",
+        "估值自日内高点 +1.90% 回撤 1.33pp（未达 1.5pp 反转阈值），科创50 -0.99%，按顺势处理并压低置信度"
+      ],
+      "sources": [
+        "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweca3091794.shtml",
+        "https://www.cls.cn/detail/2567305"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835810777
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "classic",
+      "direction": "up",
+      "confidence": 63,
+      "summary": "锂电全线反弹，持仓94%上涨",
+      "reasons": [
+        "12-21 估值 +1.72%，持仓 62 涨 / 4 跌（94% 上涨），加权贡献 +1.73pp；创业板 +1.02%",
+        "权重股普涨：比亚迪 +1.02%、宁德时代 +1.71%、汇川 +1.27%、三花 +3.57%、亿纬 +2.96%",
+        "津巴布韦 2027 年起禁止锂精矿出口继续发酵，港股锂电池股普涨；估值自日内高点仅回撤 0.48pp"
+      ],
+      "sources": [
+        "https://hk.stockstar.com/IG2026122100008285.shtml",
+        "https://m.sohu.com/a/1117723952_121157270"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835810880
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "classic",
+      "direction": "up",
+      "confidence": 57,
+      "summary": "16涨0跌超跌反弹，高波动下顺势看涨",
+      "reasons": [
+        "12-21 估值 +3.97%，持仓 16 涨 / 0 跌（100%），加权贡献 +3.97pp；自日内低点 +0.51% 拉升 3.47pp",
+        "前五大权重全部上涨：斯菱智驱 +4.55%、福赛科技 +2.33%、新泉股份 +3.81%、恒帅股份 +3.22%、模塑科技 +3.21%",
+        "12-18 单日 -6.95% 后首日修复，偏离 MA20 +5.94%；因波动极大，置信度压到 57"
+      ],
+      "sources": [
+        "https://m.sohu.com/a/1117723952_121157270",
+        "https://finance.ifeng.com/c/8yZxy63K2qG"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835810979
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "classic",
+      "direction": "up",
+      "confidence": 55,
+      "summary": "影视旅游走强，持仓88%上涨但ent历史胜率低",
+      "reasons": [
+        "12-21 估值 +2.70%，持仓 57 涨 / 8 跌（88% 上涨），加权贡献 +2.37pp；创业板 +1.02%",
+        "昆仑万维 +8.58%、蓝色光标 +6.64%、世纪华通 +2.19% 领涨；峨眉山A 涨停，影视旅游延续",
+        "商务部再提扩内需、文旅康养；ent 历史胜率偏低，置信度比同类低 2-3 点"
+      ],
+      "sources": [
+        "https://www.163.com/dy/article/LELON0HU05568W0A.html",
+        "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweca3091794.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835811085
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "classic",
+      "direction": "down",
+      "confidence": 57,
+      "summary": "持仓85%下跌，现货强但股票端不认",
+      "reasons": [
+        "12-21 估值 -0.62%，持仓 4 涨 / 23 跌（85% 下跌），加权贡献 -0.72pp；中证煤炭走弱",
+        "前五大权重全部下跌：中国神华 -1.63%、陕西煤业 -2.14%、兖矿 -0.44%、中煤 -0.85%、广汇 0.00%",
+        "估值自日内高点 +1.43% 回撤 2.05pp；现货 Q5500 报 1027 元/吨、周涨 13 元，但股票端连续走弱，按顺势猜跌"
+      ],
+      "sources": [
+        "https://m.sohu.com/a/1117658639_121925623",
+        "https://mb.hibor.com.cn/data/493421d05c13fe70443f7bc242bdad28.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835811189
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "evolved",
+      "direction": "down",
+      "confidence": 54,
+      "summary": "权重股被抽血，AI内部高低切未结束",
+      "reasons": [
+        "四问①：今日主线是数据要素/网安/量子（国家数据局行动计划）与影视旅游，AI/CPO 是资金来源而非领涨方向",
+        "四问②：资金从高位算力硬件切向低位数据/网安，今天第 1 天；基金前五大权重（合计约 40.7%）全部下跌，拖累约 -0.88pp",
+        "四问③：明日无重大国内数据，圣诞周外围量能偏低；科创50 -0.99%、估值自 +1.90% 回撤 1.33pp",
+        "四问④：若 CPO 龙头集体反弹或数据/网安行情扩散到算力软件，判断即错；故置信度仅 54"
+      ],
+      "sources": [
+        "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweca3091794.shtml",
+        "https://www.cls.cn/detail/2567305"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835819763,
+      "thesis": "CPO权重是提款机，数据/网安新主线不在这只基金的重仓里",
+      "invalidation": "若明日新易盛、中际旭创、寒武纪集体反弹且科创50转涨，则认错",
+      "overrideType": "rotation"
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "evolved",
+      "direction": "up",
+      "confidence": 61,
+      "summary": "锂电政策与广度共振，延续反弹",
+      "reasons": [
+        "四问①：新能源车产业链全线反弹，宁德 +1.71%、比亚迪 +1.02%、亿纬 +2.96%，持仓 62 涨 / 4 跌",
+        "四问②：资金从高位算力切向低位新能源，今天第 1-2 天；津巴布韦 2027 年起禁锂精矿出口继续发酵",
+        "四问③：明日无重大国内事件，关注碳酸锂期货与港股锂电联动；创业板 +1.02% 提供 beta",
+        "四问④：若锂价重新跌破 15 万元/吨或电池链广度快速收窄，则反弹结束"
+      ],
+      "sources": [
+        "https://hk.stockstar.com/IG2026122100008285.shtml",
+        "https://m.sohu.com/a/1117723952_121157270"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835819826,
+      "thesis": "锂矿出口禁令+电池链94%广度，反弹有延续性",
+      "invalidation": "若碳酸锂期货跌破15万元/吨且持仓上涨占比<50%，则认错",
+      "overrideType": "event"
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "evolved",
+      "direction": "up",
+      "confidence": 58,
+      "summary": "超跌反弹延续，但高波动只给低置信",
+      "reasons": [
+        "四问①：机器人/汽车零部件超跌修复，持仓 16 涨 / 0 跌，前五大权重 +2.33%~+4.55%",
+        "四问②：资金从算力切向低位制造，今天第 1 天；12-18 北特科技跌停后的恐慌盘今天被买回",
+        "四问③：明日无重大事件，关注特斯拉 Optimus 与机器人板块龙头能否止跌",
+        "四问④：若北特科技等龙头再度跌停或广度迅速转负，说明只是死猫跳"
+      ],
+      "sources": [
+        "https://m.sohu.com/a/1117723952_121157270",
+        "https://finance.ifeng.com/c/8yZxy63K2qG"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835819889,
+      "thesis": "12-18急跌后的超跌反弹，16涨0跌支持一日延续",
+      "invalidation": "若明日机器人龙头（北特科技等）再度跌停或持仓下跌占比>50%，则认错",
+      "overrideType": "oversold"
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "evolved",
+      "direction": "up",
+      "confidence": 57,
+      "summary": "消费政策与影视旅游共振，延续看涨",
+      "reasons": [
+        "四问①：影视传媒、旅游酒店领涨，峨眉山A 涨停，昆仑万维 +8.58%、蓝色光标 +6.64%，持仓 57 涨 / 8 跌",
+        "四问②：资金从科技高位切向消费低位，今天第 2-3 天；商务部再提扩内需、文旅康养",
+        "四问③：明日无重大事件，关注票房/旅游数据与政策落地；创业板 +1.02%",
+        "四问④：若消费只是政策脉冲、影视旅游次日转跌，则认错；ent 历史胜率低，置信度仅 57"
+      ],
+      "sources": [
+        "https://www.163.com/dy/article/LELON0HU05568W0A.html",
+        "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweca3091794.shtml"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835819949,
+      "thesis": "影视旅游+消费政策共振，88%广度支持延续",
+      "invalidation": "若明日影视旅游板块转跌且持仓上涨占比<50%，则认错",
+      "overrideType": "event"
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-21",
+      "targetDate": "2026-12-22",
+      "strategy": "evolved",
+      "direction": "up",
+      "confidence": 54,
+      "summary": "现货强、股票端超跌，赌一次修复",
+      "reasons": [
+        "四问①：今日主线是成长/数据/消费，煤炭是资金来源；但现货 Q5500 报 1027 元/吨、周涨 13 元，寒潮继续",
+        "四问②：资金从红利/煤炭切向成长，已持续约 3 天；股票端 4 涨 / 23 跌，估值自 +1.43% 回撤 2.05pp",
+        "四问③：明日寒潮延续、无重大政策；煤炭仍站上 MA20（+3.27%），3 日回撤幅度有限",
+        "四问④：若明日煤炭再跌超 1% 且下跌占比 >80%，说明股票端彻底无视现货，认错"
+      ],
+      "sources": [
+        "https://m.sohu.com/a/1117658639_121925623",
+        "https://mb.hibor.com.cn/data/493421d05c13fe70443f7bc242bdad28.html"
+      ],
+      "model": "opencode",
+      "createdAt": 1797835820014,
+      "thesis": "现货创新高与股票端连跌背离，超跌反弹概率上升",
+      "invalidation": "若明日中证煤炭再跌超1%且持仓下跌占比>80%，则认错",
+      "overrideType": "oversold"
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-22",
+      "targetDate": "2026-12-23",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 63,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -3.59%，持仓 12 涨 / 41 跌（加权 -3.57%）",
+        "趋势读数：偏离 MA5 -2.75%、MA20 -2.17%；近3日 -4.02%、近5日 -1.36%；日内自高点回撤 3.72pp",
+        "命中信号：intradayFade(down)、breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797921901599
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-22",
+      "targetDate": "2026-12-23",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 58,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -0.63%，持仓 16 涨 / 49 跌（加权 -0.64%）",
+        "趋势读数：偏离 MA5 -0.15%、MA20 +1.30%；近3日 -0.22%、近5日 +0.17%；日内自高点回撤 2.19pp",
+        "命中信号：intradayFade(down)、breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797921901599
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-22",
+      "targetDate": "2026-12-23",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 51,
+      "summary": "规则引擎：反转（intradayFade）",
+      "reasons": [
+        "反转触发：intradayFade: 估值自日内高点回撤 3.52pp（冲高回落，上方抛压）",
+        "规则读数：今日估值 +0.03%，持仓 8 涨 / 8 跌（加权 -0.00%）",
+        "趋势读数：偏离 MA5 +0.23%、MA20 +5.81%；近3日 -2.33%、近5日 +1.05%；日内自高点回撤 3.52pp",
+        "命中信号：intradayFade(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "reversal",
+      "ruleTrigger": "intradayFade: 估值自日内高点回撤 3.52pp（冲高回落，上方抛压）",
+      "createdAt": 1797921901599
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-22",
+      "targetDate": "2026-12-23",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 55,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -0.88%，持仓 14 涨 / 50 跌（加权 -0.72%）",
+        "趋势读数：偏离 MA5 +0.56%、MA20 +1.42%；近3日 +1.22%、近5日 -0.09%；日内自高点回撤 0.69pp",
+        "命中信号：breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797921901599
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-22",
+      "targetDate": "2026-12-23",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 51,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +0.38%，持仓 10 涨 / 19 跌（加权 +0.37%）",
+        "趋势读数：偏离 MA5 -0.10%、MA20 +3.30%；近3日 -0.08%、近5日 +1.22%；日内自高点回撤 0.00pp"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1797921901599
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-23",
+      "targetDate": "2026-12-24",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 63,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -2.54%，持仓 6 涨 / 47 跌（加权 -2.60%）",
+        "趋势读数：偏离 MA5 -4.31%、MA20 -5.18%；近3日 -5.66%、近5日 -6.00%；日内自高点回撤 2.53pp",
+        "命中信号：intradayFade(down)、breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798008301615
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-23",
+      "targetDate": "2026-12-24",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 63,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -1.12%，持仓 8 涨 / 59 跌（加权 -1.16%）",
+        "趋势读数：偏离 MA5 -0.87%、MA20 -0.09%；近3日 -0.06%、近5日 -2.02%；日内自高点回撤 1.53pp",
+        "命中信号：intradayFade(down)、breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798008301615
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-23",
+      "targetDate": "2026-12-24",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 63,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -3.78%，持仓 2 涨 / 14 跌（加权 -3.75%）",
+        "趋势读数：偏离 MA5 -2.77%、MA20 +0.92%；近3日 +0.73%、近5日 -4.10%；日内自高点回撤 4.30pp",
+        "命中信号：intradayFade(down)、breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798008301615
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-23",
+      "targetDate": "2026-12-24",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 60,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -0.59%，持仓 14 涨 / 51 跌（加权 -0.52%）",
+        "趋势读数：偏离 MA5 -0.22%、MA20 +0.24%；近3日 +1.06%、近5日 -0.24%；日内自高点回撤 1.02pp",
+        "命中信号：breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798008301615
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-23",
+      "targetDate": "2026-12-24",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 60,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +0.50%，持仓 13 涨 / 18 跌（加权 +0.37%）",
+        "趋势读数：偏离 MA5 +0.48%、MA20 +3.55%；近3日 +0.36%、近5日 +0.04%；日内自高点回撤 0.77pp"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798008301615
+    },
+    {
+      "fundId": "ai",
+      "fundCode": "012734",
+      "predictDate": "2026-12-24",
+      "targetDate": "2026-12-25",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 58,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +0.70%，持仓 44 涨 / 8 跌（加权 +0.84%）",
+        "趋势读数：偏离 MA5 -2.61%、MA20 -5.05%；近3日 -6.05%、近5日 -6.48%；日内自高点回撤 0.80pp",
+        "命中信号：breadthStrong(up)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798094701539
+    },
+    {
+      "fundId": "nev",
+      "fundCode": "011513",
+      "predictDate": "2026-12-24",
+      "targetDate": "2026-12-25",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 55,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +0.63%，持仓 36 涨 / 28 跌（加权 +0.65%）",
+        "趋势读数：偏离 MA5 -0.26%、MA20 -0.04%；近3日 -1.41%、近5日 -1.00%；日内自高点回撤 1.20pp"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798094701539
+    },
+    {
+      "fundId": "mfg",
+      "fundCode": "024648",
+      "predictDate": "2026-12-24",
+      "targetDate": "2026-12-25",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 50,
+      "summary": "规则引擎：反转（farAboveMa5）",
+      "reasons": [
+        "反转触发：farAboveMa5: 收盘高于 MA5 6.51%（均值回归压力）",
+        "规则读数：今日估值 +10.36%，持仓 16 涨 / 0 跌（加权 +10.38%）",
+        "趋势读数：偏离 MA5 +6.51%、MA20 +9.76%；近3日 +6.41%、近5日 +4.05%；日内自高点回撤 0.65pp",
+        "命中信号：farAboveMa5(down)、intradayRamp(up)、breadthStrong(up)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "reversal",
+      "ruleTrigger": "farAboveMa5: 收盘高于 MA5 6.51%（均值回归压力）",
+      "createdAt": 1798094701539
+    },
+    {
+      "fundId": "ent",
+      "fundCode": "014256",
+      "predictDate": "2026-12-24",
+      "targetDate": "2026-12-25",
+      "strategy": "rule",
+      "direction": "up",
+      "confidence": 52,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：涨方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 +0.11%，持仓 33 涨 / 26 跌（加权 +0.08%）",
+        "趋势读数：偏离 MA5 -0.36%、MA20 -0.24%；近3日 -1.95%、近5日 +0.15%；日内自高点回撤 0.62pp"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798094701539
+    },
+    {
+      "fundId": "coal",
+      "fundCode": "013275",
+      "predictDate": "2026-12-24",
+      "targetDate": "2026-12-25",
+      "strategy": "rule",
+      "direction": "down",
+      "confidence": 63,
+      "summary": "规则引擎：顺势（无强反转信号）",
+      "reasons": [
+        "默认顺势：跌方向未命中强度≥2的反转信号",
+        "规则读数：今日估值 -1.43%，持仓 2 涨 / 28 跌（加权 -1.45%）",
+        "趋势读数：偏离 MA5 -0.80%、MA20 +1.85%；近3日 -0.48%、近5日 -0.94%；日内自高点回撤 1.68pp",
+        "命中信号：intradayFade(down)、breadthWeak(down)"
+      ],
+      "sources": [
+        "rule-engine:scripts/guess-context.js"
+      ],
+      "model": "rule-engine",
+      "overrideType": "none",
+      "ruleStyle": "continuation",
+      "ruleTrigger": null,
+      "createdAt": 1798094701539
     }
   ],
-  "updatedAt": 1796195644217
+  "updatedAt": 1798094701552
 }

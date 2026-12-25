@@ -6,13 +6,15 @@
  *   node scripts/score-predictions.js              # 全量复盘
  *   node scripts/score-predictions.js --last 30    # 只看最近 30 条已结算
  *   node scripts/score-predictions.js --fund ent   # 只看一只
+ *   node scripts/score-predictions.js --strategy evolved  # 只看某一策略
  *   node scripts/score-predictions.js --json       # 输出 JSON（便于二次处理）
  *
- * 输出四块：
+ * 输出五块：
  *   1. 总体 / 最近 N 条准确率
  *   2. 分基金
  *   3. 顺势单 vs 反转单（这是判断「是不是在赌反转」的核心）
  *   4. 基线对照：纯惯性、全猜涨、全猜跌——模型必须跑赢纯惯性才算有价值
+ *   5. 三策略对照（classic / evolved / rule）+ 同日对比 + 进化版裁量类型分组
  *
  * 不依赖 server.js：净值直接取自天天基金 pingzhongdata。
  */
@@ -30,8 +32,22 @@ const opt = (name, dflt) => {
   return i >= 0 && args[i + 1] ? args[i + 1] : dflt;
 };
 const onlyFund = opt("fund", null);
+const onlyStrategy = opt("strategy", null);
 const lastN = Number(opt("last", 0)) || 0;
 const asJson = args.includes("--json");
+const STRATEGY_NAMES = ["classic", "evolved", "rule"];
+const STRATEGY_LABEL = {
+  classic: "旧版(classic)",
+  evolved: "进化(evolved)",
+  rule: "规则(rule)",
+};
+const OVERRIDE_LABEL = {
+  event: "事件驱动",
+  rotation: "风格切换",
+  oversold: "超跌反弹",
+  conflict: "规则冲突",
+  none: "跟随基线",
+};
 
 function shanghaiDay(ts) {
   return new Date(ts + 8 * 3600 * 1000).toISOString().slice(0, 10);
@@ -75,7 +91,10 @@ async function main() {
   const raw = fs.readFileSync(PRED_FILE, "utf8").replace(/^\uFEFF/, "");
   const store = JSON.parse(raw);
   const predictions = (store.predictions || []).filter(
-    (p) => p && (!onlyFund || p.fundId === onlyFund)
+    (p) =>
+      p &&
+      (!onlyFund || p.fundId === onlyFund) &&
+      (!onlyStrategy || (p.strategy || "classic") === onlyStrategy)
   );
   if (!predictions.length) {
     console.log("没有预测记录");
@@ -110,6 +129,11 @@ async function main() {
     rows.push({
       fundId: p.fundId,
       targetDate: p.targetDate,
+      strategy: p.strategy || "classic",
+      overrideType: p.overrideType || null,
+      thesis: p.thesis || null,
+      invalidation: p.invalidation || null,
+      backfill: !!p.backfill,
       pred: p.direction,
       conf: p.confidence,
       real: Number(real.toFixed(2)),
@@ -121,6 +145,11 @@ async function main() {
   }
 
   rows.sort((a, b) => a.targetDate.localeCompare(b.targetDate) || a.fundId.localeCompare(b.fundId));
+
+  if (!rows.length) {
+    console.log("没有已结算的预测记录（目标日真实净值可能尚未公布）");
+    return;
+  }
 
   const pick = (arr) => (lastN && arr.length > lastN ? arr.slice(-lastN) : arr);
   const scope = pick(rows);
@@ -141,6 +170,47 @@ async function main() {
   const upHit = scope.filter((r) => r.realDir === "up").length;
 
   const totalHit = scope.filter((r) => r.hit).length;
+  const stat = (arr) => {
+    const hit = arr.filter((r) => r.hit).length;
+    return { n: arr.length, hit, p: pct(hit, arr.length) };
+  };
+
+  const perStrategy = {};
+  for (const s of STRATEGY_NAMES) {
+    const arr = scope.filter((r) => r.strategy === s);
+    if (arr.length) perStrategy[s] = stat(arr);
+  }
+
+  // 三策略齐全的目标日：同一天同一批基金上的公平对比
+  const datesByStrategy = new Map();
+  for (const r of scope) {
+    if (!datesByStrategy.has(r.strategy)) datesByStrategy.set(r.strategy, new Set());
+    datesByStrategy.get(r.strategy).add(r.targetDate);
+  }
+  const allStrategies = STRATEGY_NAMES.filter((s) => datesByStrategy.has(s));
+  let commonDates = [];
+  if (allStrategies.length >= 2) {
+    commonDates = [...datesByStrategy.get(allStrategies[0])].filter((d) =>
+      allStrategies.every((s) => datesByStrategy.get(s).has(d))
+    );
+  }
+  const commonSet = new Set(commonDates);
+  const common = {};
+  if (commonDates.length) {
+    for (const s of allStrategies) {
+      common[s] = stat(scope.filter((r) => r.strategy === s && commonSet.has(r.targetDate)));
+    }
+  }
+
+  const overrideTypes = {};
+  for (const r of scope) {
+    if (r.strategy !== "evolved" || !r.overrideType) continue;
+    if (!overrideTypes[r.overrideType]) overrideTypes[r.overrideType] = [];
+    overrideTypes[r.overrideType].push(r);
+  }
+  const overrideStats = {};
+  for (const [k, arr] of Object.entries(overrideTypes)) overrideStats[k] = stat(arr);
+
   const summary = {
     n: scope.length,
     hit: totalHit,
@@ -155,6 +225,10 @@ async function main() {
       alwaysDown: { n: scope.length, hit: scope.length - upHit, p: pct(scope.length - upHit, scope.length) },
     },
     edgeVsMomentum: pct(totalHit, scope.length) != null ? Number((pct(totalHit, scope.length) - pct(momentumHit, scope.length)).toFixed(1)) : null,
+    perStrategy,
+    commonDates,
+    common,
+    overrideTypes: overrideStats,
   };
 
   if (asJson) {
@@ -171,6 +245,36 @@ async function main() {
   console.log(`全猜跌基线          ${bar(summary.baseline.alwaysDown.p)}`);
   console.log(`相对纯惯性          ${summary.edgeVsMomentum >= 0 ? "+" : ""}${summary.edgeVsMomentum}pp`);
 
+  if (Object.keys(summary.perStrategy).length) {
+    console.log("\n-- 三策略对照 --");
+    for (const s of STRATEGY_NAMES) {
+      const v = summary.perStrategy[s];
+      if (!v) continue;
+      console.log(`${STRATEGY_LABEL[s].padEnd(16)} ${bar(v.p)}  ${v.hit}/${v.n}`);
+    }
+    if (summary.commonDates.length) {
+      console.log(
+        `  [同日对比 ${summary.commonDates[0]} ~ ${
+          summary.commonDates[summary.commonDates.length - 1]
+        }，${summary.commonDates.length} 天]`
+      );
+      for (const s of STRATEGY_NAMES) {
+        const v = summary.common[s];
+        if (!v) continue;
+        console.log(`  ${STRATEGY_LABEL[s].padEnd(14)} ${bar(v.p)}  ${v.hit}/${v.n}`);
+      }
+    }
+    const ovKeys = Object.keys(summary.overrideTypes);
+    if (ovKeys.length) {
+      console.log("\n-- 进化版裁量类型 --");
+      for (const k of ovKeys) {
+        const v = summary.overrideTypes[k];
+        const label = `${OVERRIDE_LABEL[k] || k}(${k})`;
+        console.log(`${label.padEnd(20)} ${bar(v.p)}  ${v.hit}/${v.n}`);
+      }
+    }
+  }
+
   console.log("\n-- 顺势 vs 反转 --");
   console.log(`顺势单  ${bar(summary.continuation.p)}  ${summary.continuation.hit}/${summary.continuation.n}`);
   console.log(`反转单  ${bar(summary.reversal.p)}  ${summary.reversal.hit}/${summary.reversal.n}   占全部 ${summary.reversalShare}%`);
@@ -185,8 +289,11 @@ async function main() {
   for (const r of tail) {
     const tag = r.hit ? "✓" : "✗";
     const style = r.style === "reversal" ? "反转" : r.style === "continuation" ? "顺势" : "  - ";
+    const sLabel = { classic: "旧", evolved: "进", rule: "规" }[r.strategy] || "?";
     console.log(
-      `  ${r.targetDate}  ${r.fundId.padEnd(3)} 猜${r.pred === "up" ? "涨" : "跌"}(${r.conf}%)  ${style}  实际 ${r.real > 0 ? "+" : ""}${r.real}%  ${tag}`
+      `  ${r.targetDate}  ${r.fundId.padEnd(3)} [${sLabel}] 猜${r.pred === "up" ? "涨" : "跌"}(${r.conf}%)  ${style}  实际 ${r.real > 0 ? "+" : ""}${r.real}%  ${tag}${
+        r.backfill ? " [补录]" : ""
+      }`
     );
   }
 

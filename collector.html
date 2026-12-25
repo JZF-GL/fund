@@ -93,8 +93,8 @@
     <section class="chart-panel" id="guessPanel">
       <div class="chart-header">
         <div class="chart-title-group">
-          <h2>猜次日涨跌日历</h2>
-          <span class="guess-acc" id="guessAcc30" title="统计目标日在最近 30 个工作日内的已结算预测">近30个工作日：--</span>
+          <h2>猜次日涨跌日历（三策略）</h2>
+          <span class="guess-acc" id="guessAcc30" title="近30个工作日命中率：旧=旧版策略，进=进化版策略，规=规则引擎（14:45 自动）">近30个工作日：--</span>
         </div>
         <div class="chart-tools">
           <div class="muted" id="guessStats">加载中...</div>
@@ -110,7 +110,8 @@
       </div>
       <div class="guess-calendar" id="guessCalendar"></div>
       <div class="muted" id="guessNote" style="padding:8px 0">
-        猜 = AI 当日 14:30 分析后给出的次日收盘方向；实 = 次日真实净值涨跌。无预测记录的日期留空。
+        旧 = 旧版 AI 策略；进 = 进化版 AI 策略（四问 + 论点/认错条件）；规 = 规则引擎（每交易日 14:45 自动执行）。
+        实 = 目标日真实净值涨跌。三套策略各自统计命中率；左侧色条：全中 / 全错 / 混合。
       </div>
     </section>
 

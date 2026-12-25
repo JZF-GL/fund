@@ -9,14 +9,20 @@
  *     --source "https://example.com/news"
  *
  * 参数：
- *   --fund     基金代码（012734 / 011513 / 024648 / 014256 / 013275）或 id（ai / nev / mfg / ent / coal），必填
- *   --target   目标交易日 YYYY-MM-DD，缺省自动取下一个工作日
- *   --dir      up / down / flat（也接受 涨 / 跌 / 平）
- *   --conf     置信度 0-100，缺省 55
- *   --summary  一句话结论
- *   --reason  依据（可重复）
- *   --source  信息来源 URL/标题（可重复）
- *   --model   记录模型名，缺省 "opencode"
+ *   --fund       基金代码（012734 / 011513 / 024648 / 014256 / 013275）或 id（ai / nev / mfg / ent / coal），必填
+ *   --target     目标交易日 YYYY-MM-DD，缺省自动取下一个工作日
+ *   --dir        up / down / flat（也接受 涨 / 跌 / 平）
+ *   --conf       置信度 0-100，缺省 55
+ *   --summary    一句话结论
+ *   --reason    依据（可重复）
+ *   --source    信息来源 URL/标题（可重复）
+ *   --model     记录模型名，缺省 "opencode"
+ *   --strategy  classic（旧版）/ evolved（进化版）/ rule（规则引擎），缺省 classic
+ *   --thesis    一句话论点（进化版建议必填）
+ *   --invalidation 认错条件：出现什么信号就承认判断错误（进化版建议必填）
+ *   --override  裁量类型 event / rotation / oversold / conflict / none（进化版建议必填）
+ *
+ * 唯一键 = (fundCode, targetDate, strategy)，三套策略各自独立、互不覆盖。
  */
 const fs = require("fs");
 const path = require("path");
@@ -79,6 +85,17 @@ function normalizeDir(v) {
   if (["up", "涨", "+", "1"].includes(s)) return "up";
   if (["down", "跌", "-", "-1"].includes(s)) return "down";
   if (["flat", "平", "0"].includes(s)) return "flat";
+  return null;
+}
+
+const STRATEGIES = ["classic", "evolved", "rule"];
+const STRATEGY_LABEL = { classic: "旧版", evolved: "进化", rule: "规则" };
+const OVERRIDE_TYPES = ["event", "rotation", "oversold", "conflict", "none"];
+
+function normalizeStrategy(v) {
+  const s = String(v || "").toLowerCase();
+  if (!s) return "classic";
+  if (STRATEGIES.includes(s)) return s;
   return null;
 }
 
@@ -148,6 +165,18 @@ function main() {
     process.exit(1);
   }
 
+  const strategy = normalizeStrategy(args.strategy);
+  if (!strategy) {
+    console.error(`--strategy 需要 classic / evolved / rule（收到 ${args.strategy}）`);
+    process.exit(1);
+  }
+
+  const overrideType = args.override ? String(args.override).trim().toLowerCase() : null;
+  if (overrideType && !OVERRIDE_TYPES.includes(overrideType)) {
+    console.error(`--override 需要 ${OVERRIDE_TYPES.join(" / ")}（收到 ${args.override}）`);
+    process.exit(1);
+  }
+
   const today = shanghaiToday();
   const targetDate = args.target || nextWeekday(today);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(targetDate)) {
@@ -169,19 +198,32 @@ function main() {
     fundCode,
     predictDate: today,
     targetDate,
+    strategy,
     direction,
     confidence,
     summary: String(args.summary || "").trim(),
     reasons: args.reasons.filter(Boolean),
     sources: args.sources.filter(Boolean),
-    model: args.model || "opencode",
+    model: args.model || (strategy === "rule" ? "rule-engine" : "opencode"),
     createdAt: Date.now(),
   };
+  const thesis = String(args.thesis || "").trim();
+  const invalidation = String(args.invalidation || "").trim();
+  if (thesis) record.thesis = thesis;
+  if (invalidation) record.invalidation = invalidation;
+  if (strategy === "evolved") record.overrideType = overrideType || "none";
+  else if (overrideType) record.overrideType = overrideType;
 
   const store = readStore();
   const before = store.predictions.length;
   store.predictions = store.predictions.filter(
-    (p) => !(p && p.fundCode === fundCode && p.targetDate === targetDate)
+    (p) =>
+      !(
+        p &&
+        p.fundCode === fundCode &&
+        p.targetDate === targetDate &&
+        (p.strategy || "classic") === strategy
+      )
   );
   store.predictions.push(record);
   store.predictions.sort((a, b) =>
@@ -197,20 +239,38 @@ function main() {
 
   const action = before === store.predictions.length ? "更新" : "新增";
   console.log(
-    `${action} ${fundCode} 目标 ${targetDate} -> ${
+    `${action} [${STRATEGY_LABEL[strategy]}] ${fundCode} 目标 ${targetDate} -> ${
       { up: "涨", down: "跌", flat: "平" }[direction]
     }（置信 ${confidence}%）`
   );
   console.log(`已写入 ${path.relative(ROOT, FILE)}`);
-  return { direction, confidence, fundId, reasons: record.reasons };
+  return {
+    direction,
+    confidence,
+    fundId,
+    reasons: record.reasons,
+    strategy,
+    targetDate,
+    thesis,
+    invalidation,
+  };
 }
 
 async function run() {
   const res = main();
   if (!res) return;
-  const { direction, confidence, fundId, reasons } = res;
+  const { direction, confidence, fundId, reasons, strategy, thesis, invalidation } = res;
 
-  const prevDir = await prevDirOf(fundId);
+  if (strategy === "evolved") {
+    if (!thesis) {
+      console.warn("⚠ 进化版缺少 --thesis：四问的结论应写成一句话论点。");
+    }
+    if (!invalidation) {
+      console.warn("⚠ 进化版缺少 --invalidation：没有认错条件的判断无法复盘。");
+    }
+  }
+
+  const prevDir = strategy === "classic" ? await prevDirOf(fundId) : null;
   if (prevDir && direction !== "flat" && direction !== prevDir) {
     const hasTrigger = reasons.some((r) => /反转触发/.test(r));
     if (!hasTrigger) {
